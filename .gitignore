@@ -1,0 +1,9 @@
+node_modules/
+.game-state.json
+*.tmp
+npm-debug.log*
+.DS_Store
+.env
+_site/
+finals/tv/
+finals/answers.html

@@ -1,0 +1,86 @@
+[
+  {
+    "id": "bonus-75",
+    "label": "Bonus 75",
+    "effect": "ADD_POINTS",
+    "value": 75,
+    "color": "#2ecc71"
+  },
+  {
+    "id": "bonus-150",
+    "label": "Bonus 150",
+    "effect": "ADD_POINTS",
+    "value": 150,
+    "color": "#58d68d"
+  },
+  {
+    "id": "jackpot-200",
+    "label": "Jackpot 200",
+    "effect": "ADD_POINTS",
+    "value": 200,
+    "color": "#f1c40f"
+  },
+  {
+    "id": "lose-75",
+    "label": "Lose 75",
+    "effect": "DEDUCT_POINTS",
+    "value": 75,
+    "color": "#e74c3c"
+  },
+  {
+    "id": "lose-125",
+    "label": "Lose 125",
+    "effect": "DEDUCT_POINTS",
+    "value": 125,
+    "color": "#c0392b"
+  },
+  {
+    "id": "steal-100",
+    "label": "Steal 100",
+    "effect": "STEAL_POINTS",
+    "value": 100,
+    "color": "#ff6b35"
+  },
+  {
+    "id": "double-down",
+    "label": "Next Answer 2x",
+    "effect": "MULTIPLIER",
+    "value": 2,
+    "color": "#2ef2c4"
+  },
+  {
+    "id": "skip-next",
+    "label": "Freeze a Rival",
+    "effect": "SKIP_NEXT",
+    "value": 0,
+    "color": "#3498db"
+  },
+  {
+    "id": "shield",
+    "label": "Sabotage Shield",
+    "effect": "GRANT_SHIELD",
+    "value": 0,
+    "color": "#00bcd4"
+  },
+  {
+    "id": "share-loot",
+    "label": "Share the Loot",
+    "effect": "SHARE_LOOT",
+    "value": 50,
+    "color": "#9b59b6"
+  },
+  {
+    "id": "underdog",
+    "label": "Underdog Boost",
+    "effect": "UNDERDOG",
+    "value": 125,
+    "color": "#e67e22"
+  },
+  {
+    "id": "streak-keep",
+    "label": "Streak Insurance",
+    "effect": "STREAK_KEEP",
+    "value": 0,
+    "color": "#1abc9c"
+  }
+]

@@ -1,0 +1,3014 @@
+{
+  "_comment": "Party quiz bank. Each category has 3 easy, 5 medium and 7 hard questions. Easy = most of the room with a pause. Medium = splits the room. Hard = a few specialists. Distractors are nearby traps, never joke answers. hint is host-only emcee copy.",
+  "categories": [
+    {
+      "id": "tech",
+      "name": "Tech & Internet",
+      "color": "#22d3ee",
+      "questions": [
+        {
+          "points": 100,
+          "id": "tc-e1",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "In a web address, “www” stands for…",
+          "options": [
+            "World Wide Web",
+            "World Web Wide",
+            "Wide World Web",
+            "Web World Wide"
+          ],
+          "correct": 0,
+          "hint": "The three Ws at the front of old-school URLs. If stuck: “it’s the Web… but worldwide.”"
+        },
+        {
+          "points": 100,
+          "id": "tc-e2",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "In computing, “CPU” stands for…",
+          "options": [
+            "Central Processing Unit",
+            "Computer Personal Unit",
+            "Central Program Utility",
+            "Core Power Unit"
+          ],
+          "correct": 0,
+          "hint": "The chip that does the thinking. “Central” is the giveaway."
+        },
+        {
+          "points": 100,
+          "id": "tc-e3",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "QR in “QR code” stands for…",
+          "options": [
+            "Quick Response",
+            "Quality Read",
+            "Quick Read",
+            "Query Response"
+          ],
+          "correct": 0,
+          "hint": "Built to be scanned fast. Quick… Response."
+        },
+        {
+          "points": 200,
+          "id": "tc-m1",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which programming language shares its name with an Indonesian island famous for coffee?",
+          "options": [
+            "Python",
+            "Java",
+            "Ruby",
+            "Kotlin"
+          ],
+          "correct": 1,
+          "hint": "Java. Kotlin is also an island, but it is Russian, near St Petersburg."
+        },
+        {
+          "points": 200,
+          "id": "tc-m2",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "How many bits are in one byte?",
+          "options": [
+            "4",
+            "8",
+            "16",
+            "32"
+          ],
+          "correct": 1,
+          "hint": "Eight. Four bits is a nibble, a fun bonus fact."
+        },
+        {
+          "points": 200,
+          "id": "tc-m3",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "“HTTP” stands for…",
+          "options": [
+            "HyperText Transfer Protocol",
+            "High Transfer Text Protocol",
+            "HyperText Transmission Process",
+            "Host Text Transfer Protocol"
+          ],
+          "correct": 0,
+          "hint": "Hypertext moves between browser and server. Transfer Protocol."
+        },
+        {
+          "points": 200,
+          "id": "tc-m4",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which of these is a version-control system?",
+          "options": [
+            "Git",
+            "Gulp",
+            "Grunt",
+            "Gradle"
+          ],
+          "correct": 0,
+          "hint": "Git tracks code history. Gulp and Grunt run tasks; Gradle builds projects."
+        },
+        {
+          "points": 200,
+          "id": "tc-m5",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The HTTP status code 404 means…",
+          "options": [
+            "Server error",
+            "Not found",
+            "Forbidden",
+            "Moved permanently"
+          ],
+          "correct": 1,
+          "hint": "The classic “page not found”. 403 is forbidden, 500 is a server error."
+        },
+        {
+          "points": 300,
+          "id": "tc-h1",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The first message sent over ARPANET in 1969 crashed after which letters of “LOGIN”?",
+          "options": [
+            "LO",
+            "L",
+            "LOG",
+            "LOGI"
+          ],
+          "correct": 0,
+          "hint": "Only “LO” made it before the system fell over. Accidentally poetic: “lo and behold”."
+        },
+        {
+          "points": 300,
+          "id": "tc-h2",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Who is credited with inventing the World Wide Web?",
+          "options": [
+            "Vint Cerf",
+            "Tim Berners-Lee",
+            "Linus Torvalds",
+            "Bill Gates"
+          ],
+          "correct": 1,
+          "hint": "Tim Berners-Lee at CERN, 1989. Vint Cerf co-designed TCP/IP, which is the internet, not the Web."
+        },
+        {
+          "points": 300,
+          "id": "tc-h3",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Linux was first released in which year?",
+          "options": [
+            "1987",
+            "1991",
+            "1995",
+            "1999"
+          ],
+          "correct": 1,
+          "hint": "Linus Torvalds posted it in 1991 as “just a hobby”."
+        },
+        {
+          "points": 300,
+          "id": "tc-h4",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "What is decimal 13 in binary?",
+          "options": [
+            "1011",
+            "1101",
+            "1110",
+            "1001"
+          ],
+          "correct": 1,
+          "hint": "8 + 4 + 1 = 13, so 1101."
+        },
+        {
+          "points": 300,
+          "id": "tc-h5",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "JavaScript was created at which company?",
+          "options": [
+            "Microsoft",
+            "Netscape",
+            "Sun Microsystems",
+            "Oracle"
+          ],
+          "correct": 1,
+          "hint": "Brendan Eich wrote it at Netscape in about ten days in 1995. Sun only lent the “Java” name."
+        },
+        {
+          "points": 300,
+          "id": "tc-h6",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "IPv6 addresses are how many bits long?",
+          "options": [
+            "32",
+            "64",
+            "128",
+            "256"
+          ],
+          "correct": 2,
+          "hint": "IPv4 is 32 bits; IPv6 is 128."
+        },
+        {
+          "points": 300,
+          "id": "tc-h7",
+          "category": "tech",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Y2K bug came from…",
+          "options": [
+            "Storing years as two digits",
+            "A worm that spread on 1 January 2000",
+            "A leap-second miscalculation",
+            "Satellite clock drift"
+          ],
+          "correct": 0,
+          "hint": "“99” rolling over to “00” looked like 1900 to old software."
+        }
+      ]
+    },
+    {
+      "id": "gaming",
+      "name": "Gaming & Nerd Culture",
+      "color": "#e74c3c",
+      "questions": [
+        {
+          "points": 100,
+          "id": "gm-e1",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Grand Theft Auto is developed by which studio?",
+          "options": [
+            "Electronic Arts",
+            "Rockstar Games",
+            "Ubisoft Montreal",
+            "Bethesda Game Studios"
+          ],
+          "correct": 1,
+          "hint": "North American studio behind GTA and Red Dead. EA publishes sports; Ubisoft does Assassin’s Creed; Bethesda does Elder Scrolls."
+        },
+        {
+          "points": 100,
+          "id": "gm-e2",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "The original three Pokémon starters are Bulbasaur, Charmander and…",
+          "options": [
+            "Pikachu",
+            "Squirtle",
+            "Eevee",
+            "Mewtwo"
+          ],
+          "correct": 1,
+          "hint": "The water starter of Gen 1. Pikachu is the mascot, not a Kanto starter; Eevee is later; Mewtwo is a legendary."
+        },
+        {
+          "points": 100,
+          "id": "gm-e3",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "In BGMI / PUBG, the shrinking play-area pressure is called the…",
+          "options": [
+            "Red zone",
+            "Blue zone",
+            "Airdrop",
+            "Gulag"
+          ],
+          "correct": 1,
+          "hint": "The shrinking safe circle. Red zone is the bombing area; Gulag is Warzone; airdrop is loot from the sky."
+        },
+        {
+          "points": 200,
+          "id": "gm-m1",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Free Fire is published by Garena. Krafton is best known for…",
+          "options": [
+            "Valorant",
+            "PUBG / Battlegrounds",
+            "Fortnite",
+            "Apex Legends"
+          ],
+          "correct": 1,
+          "hint": "Korean publisher of Battlegrounds. Garena does Free Fire; Epic does Fortnite; Riot does Valorant; Respawn does Apex."
+        },
+        {
+          "points": 200,
+          "id": "gm-m2",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Valorant and League of Legends are both made by…",
+          "options": [
+            "Valve",
+            "Riot Games",
+            "Blizzard",
+            "Epic Games"
+          ],
+          "correct": 1,
+          "hint": "Same company as League of Legends. Valve is Steam/CS; Blizzard is WoW; Epic is Fortnite."
+        },
+        {
+          "points": 200,
+          "id": "gm-m3",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The Konami Code starts…",
+          "options": [
+            "Left, Left, Right, Right",
+            "Up, Up, Down, Down",
+            "A, B, A, B, Start",
+            "Select, Start, Select, Start"
+          ],
+          "correct": 1,
+          "hint": "The Gradius/Contra cheat: D-pad up twice, down twice, then left-right-left-right-BA. It starts vertical, not with the buttons."
+        },
+        {
+          "points": 200,
+          "id": "gm-m4",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The original Pokémon games shipped on…",
+          "options": [
+            "NES",
+            "Game Boy",
+            "Nintendo 64",
+            "GameCube"
+          ],
+          "correct": 1,
+          "hint": "1996 handheld, Red and Blue (Green in Japan). Too late for NES, too early for N64/GameCube."
+        },
+        {
+          "points": 200,
+          "id": "gm-m5",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "EA’s football series dropped the FIFA name for…",
+          "options": [
+            "PES 2025",
+            "EA Sports FC",
+            "FIFA Street",
+            "eFootball"
+          ],
+          "correct": 1,
+          "hint": "The FIFA licence ended; EA kept the football sim and renamed it. Konami’s rival series is eFootball."
+        },
+        {
+          "points": 300,
+          "id": "gm-h1",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "IGI 2’s subtitle is…",
+          "options": [
+            "I’m Going In",
+            "Covert Strike",
+            "Inner Ghosts",
+            "Iron Guard"
+          ],
+          "correct": 1,
+          "hint": "The 2003 sequel. “I’m Going In” is the first IGI, not the subtitle of 2."
+        },
+        {
+          "points": 300,
+          "id": "gm-h2",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Gordon Freeman is the silent protagonist of…",
+          "options": [
+            "Deus Ex",
+            "Half-Life",
+            "BioShock",
+            "Prey"
+          ],
+          "correct": 1,
+          "hint": "Crowbar physicist at Black Mesa. JC Denton is Deus Ex; Jack is BioShock; Morgan Yu is Prey."
+        },
+        {
+          "points": 300,
+          "id": "gm-h3",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Hyrule is the main setting of The Legend of Zelda. Majora’s Mask is set in…",
+          "options": [
+            "Lorule",
+            "Termina",
+            "Koholint",
+            "Skyloft"
+          ],
+          "correct": 1,
+          "hint": "The three-day moon world of Majora’s Mask. Lorule is A Link Between Worlds; Koholint is Link’s Awakening; Skyloft is Skyward Sword."
+        },
+        {
+          "points": 300,
+          "id": "gm-h4",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The cake joke “the cake is a lie” comes from…",
+          "options": [
+            "Portal",
+            "Half-Life 2",
+            "BioShock",
+            "System Shock 2"
+          ],
+          "correct": 0,
+          "hint": "GLaDOS’s promised cake in the portal-gun test chambers. Companion cube is the other giveaway."
+        },
+        {
+          "points": 300,
+          "id": "gm-h5",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "In Dark Souls, the message you see on death is…",
+          "options": [
+            "Game Over",
+            "YOU DIED",
+            "Wasted",
+            "Fatality"
+          ],
+          "correct": 1,
+          "hint": "Soulsborne death card in giant caps. “Wasted” is GTA; “Fatality” is Mortal Kombat."
+        },
+        {
+          "points": 300,
+          "id": "gm-h6",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Metal Gear’s codec radio is most associated with which hero?",
+          "options": [
+            "Solid Snake",
+            "Sam Fisher",
+            "Agent 47",
+            "Big Boss only in Revengeance"
+          ],
+          "correct": 0,
+          "hint": "Codec calls and a cardboard box. Sam Fisher is Splinter Cell; 47 is Hitman. Revengeance is Raiden’s game."
+        },
+        {
+          "points": 300,
+          "id": "gm-h7",
+          "category": "gaming",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A TAS in speedrunning is a…",
+          "options": [
+            "Tournament average score",
+            "Tool-assisted speedrun",
+            "Time-attack season",
+            "Team attack strategy"
+          ],
+          "correct": 1,
+          "hint": "Emulators and frame-perfect inputs — not a live human personal-best. “Tool-assisted,” not tournament."
+        }
+      ]
+    },
+    {
+      "id": "pop",
+      "name": "Pop Culture",
+      "color": "#ff4fa3",
+      "questions": [
+        {
+          "points": 100,
+          "id": "pc-e1",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "CSK’s home ground is…",
+          "options": [
+            "Wankhede",
+            "M. A. Chidambaram (Chepauk)",
+            "Chinnaswamy",
+            "Eden Gardens"
+          ],
+          "correct": 1,
+          "hint": "Chennai’s Chepauk. Wankhede is Mumbai; Eden is Kolkata; Chinnaswamy is Bengaluru."
+        },
+        {
+          "points": 100,
+          "id": "pc-e2",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "In IPL fandom, “Thala” is the nickname for…",
+          "options": [
+            "Virat Kohli",
+            "MS Dhoni",
+            "Rohit Sharma",
+            "Ravindra Jadeja"
+          ],
+          "correct": 1,
+          "hint": "CSK fans’ name for MS. Kohli is King; Rohit is Hitman; Jadeja is Sir."
+        },
+        {
+          "points": 100,
+          "id": "pc-e3",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "India beat which side in the 2024 men’s T20 World Cup final?",
+          "options": [
+            "England",
+            "South Africa",
+            "Australia",
+            "New Zealand"
+          ],
+          "correct": 1,
+          "hint": "Barbados 2024 — India vs the Proteas. England was 2022; Australia is the usual World Cup final guess."
+        },
+        {
+          "points": 200,
+          "id": "pc-m1",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Abhinav Bindra’s Olympic gold was in…",
+          "options": [
+            "10m air rifle",
+            "Trap shooting",
+            "Archery",
+            "Pistol 25m"
+          ],
+          "correct": 0,
+          "hint": "Beijing 2008, India’s first individual Olympic gold — 10 metre air rifle. Not trap, not pistol, not archery."
+        },
+        {
+          "points": 200,
+          "id": "pc-m2",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The first IPL season was in…",
+          "options": [
+            "2007",
+            "2008",
+            "2009",
+            "2010"
+          ],
+          "correct": 1,
+          "hint": "Brendon McCullum 158*, Rajasthan Royals won. 2007 is the T20 World Cup India won, not IPL year one."
+        },
+        {
+          "points": 200,
+          "id": "pc-m3",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "KGF’s director is…",
+          "options": [
+            "S.S. Rajamouli",
+            "Prashanth Neel",
+            "Sukumar",
+            "Rishab Shetty"
+          ],
+          "correct": 1,
+          "hint": "KGF and Salaar. Rajamouli is Baahubali/RRR; Rishab Shetty is Kantara; Sukumar is Pushpa."
+        },
+        {
+          "points": 200,
+          "id": "pc-m4",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Neeraj Chopra’s Olympic gold was in…",
+          "options": [
+            "Shot put",
+            "Javelin throw",
+            "Discus throw",
+            "Hammer throw"
+          ],
+          "correct": 1,
+          "hint": "Tokyo 2020 (held 2021). The other three are the other Olympic throws — same family, wrong implement."
+        },
+        {
+          "points": 200,
+          "id": "pc-m5",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Bigg Boss is adapted from which global format?",
+          "options": [
+            "Survivor",
+            "Big Brother",
+            "Love Island",
+            "The Voice"
+          ],
+          "correct": 1,
+          "hint": "Endemol’s house format. Survivor is the island; Love Island is dating; The Voice is singing chairs."
+        },
+        {
+          "points": 300,
+          "id": "pc-h1",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Who won IPL 2012?",
+          "options": [
+            "Chennai Super Kings",
+            "Kolkata Knight Riders",
+            "Mumbai Indians",
+            "Rajasthan Royals"
+          ],
+          "correct": 1,
+          "hint": "Gambhir’s Knight Riders, first title, beat CSK in the final. MI’s first cup was 2013; RR was 2008."
+        },
+        {
+          "points": 300,
+          "id": "pc-h2",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Naatu Naatu’s on-screen singers (the two leads of the number) are Rahul Sipligunj and…",
+          "options": [
+            "Sid Sriram",
+            "Kaala Bhairava",
+            "Anurag Kulkarni",
+            "Shankar Mahadevan"
+          ],
+          "correct": 1,
+          "hint": "The two voices you hear on the courtyard dance. Sid Sriram is a different Tollywood voice; MM Keeravani composed it."
+        },
+        {
+          "points": 300,
+          "id": "pc-h3",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Gukesh Dommaraju won the 2024 World Chess Championship against…",
+          "options": [
+            "Magnus Carlsen",
+            "Ding Liren",
+            "Ian Nepomniachtchi",
+            "Fabiano Caruana"
+          ],
+          "correct": 1,
+          "hint": "Singapore 2024. Carlsen had given up the classical title; Gukesh beat the sitting Chinese champion."
+        },
+        {
+          "points": 300,
+          "id": "pc-h4",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "BLACKPINK is under which company?",
+          "options": [
+            "HYBE",
+            "YG Entertainment",
+            "JYP Entertainment",
+            "SM Entertainment"
+          ],
+          "correct": 1,
+          "hint": "Jennie, Lisa, Rosé, Jisoo — YG. HYBE is BTS; JYP is TWICE; SM is aespa/EXO."
+        },
+        {
+          "points": 300,
+          "id": "pc-h5",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Andhadhun was directed by…",
+          "options": [
+            "Sriram Raghavan",
+            "Anurag Kashyap",
+            "Vikramaditya Motwane",
+            "Tigmanshu Dhulia"
+          ],
+          "correct": 0,
+          "hint": "Same director as Badlapur / Johnny Gaddaar. Kashyap is Gangs of Wasseypur; Motwane is Sacred Games."
+        },
+        {
+          "points": 300,
+          "id": "pc-h6",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A.R. Rahman’s first Oscar for Best Original Song was for…",
+          "options": [
+            "Jai Ho",
+            "O Saya",
+            "Naatu Naatu",
+            "Chaiyya Chaiyya"
+          ],
+          "correct": 0,
+          "hint": "Slumdog Millionaire, 2009. O Saya was nominated the same night; Naatu Naatu is RRR, decades later."
+        },
+        {
+          "points": 300,
+          "id": "pc-h7",
+          "category": "pop",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "In Tamil cinema, “Thala” is Ajith’s fan title. “Thalapathy” is…",
+          "options": [
+            "Suriya",
+            "Vijay",
+            "Dhanush",
+            "Sivakarthikeyan"
+          ],
+          "correct": 1,
+          "hint": "Ajith = Thala, Vijay = Thalapathy. Don’t mix it with IPL “Thala” for Dhoni — this one is Kollywood."
+        }
+      ]
+    },
+    {
+      "id": "screen",
+      "name": "TV Shows / Movies",
+      "color": "#9b59b6",
+      "questions": [
+        {
+          "points": 100,
+          "id": "tv-e1",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "In 3 Idiots, “Virus” is the campus nickname of…",
+          "options": [
+            "Chatur Ramalingam",
+            "Viru Sahastrabuddhe",
+            "Ranchoddas Shamaldas Chanchad",
+            "Millimeter’s father"
+          ],
+          "correct": 1,
+          "hint": "Boman Irani’s strict director. Rancho is Aamir; Chatur is the “all is well” speech rival."
+        },
+        {
+          "points": 100,
+          "id": "tv-e2",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Who played Captain America in the MCU?",
+          "options": [
+            "Chris Hemsworth",
+            "Chris Evans",
+            "Chris Pratt",
+            "Chris Pine"
+          ],
+          "correct": 1,
+          "hint": "The Chris stack: Hemsworth is Thor, Pratt is Star-Lord, Pine is Star Trek’s Kirk."
+        },
+        {
+          "points": 100,
+          "id": "tv-e3",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Bahubali’s fictional kingdom is…",
+          "options": [
+            "Hastinapur",
+            "Mahishmati",
+            "Magadha",
+            "Vijayanagara"
+          ],
+          "correct": 1,
+          "hint": "Rajamouli’s fictional south-Indian empire. Hastinapur is Mahabharata; Vijayanagara was a real historical empire."
+        },
+        {
+          "points": 200,
+          "id": "tv-m1",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Dangal is based on the Phogat family’s story in…",
+          "options": [
+            "Boxing",
+            "Wrestling",
+            "Kabaddi",
+            "Judo"
+          ],
+          "correct": 1,
+          "hint": "Mahavir Singh Phogat and daughters Geeta and Babita. Same sport as the dangal in the title, not boxing or kabaddi."
+        },
+        {
+          "points": 200,
+          "id": "tv-m2",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "KGF is set around which mines?",
+          "options": [
+            "Coal (Jharia)",
+            "Gold (Kolar)",
+            "Diamond (Panna)",
+            "Iron (Bellary)"
+          ],
+          "correct": 1,
+          "hint": "Kolar Gold Fields, Karnataka — the initials in the title. Jharia is coal; Panna is diamonds."
+        },
+        {
+          "points": 200,
+          "id": "tv-m3",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "RRR’s Oscar-winning song is…",
+          "options": [
+            "Dosti",
+            "Naatu Naatu",
+            "Komuram Bheemudo",
+            "Etthara Jenda"
+          ],
+          "correct": 1,
+          "hint": "Best Original Song. Dosti is the friendship anthem, not the Oscar winner."
+        },
+        {
+          "points": 200,
+          "id": "tv-m4",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Gabbar Singh in Sholay was played by…",
+          "options": [
+            "Amjad Khan",
+            "Amrish Puri",
+            "Pran",
+            "Ranjeet"
+          ],
+          "correct": 0,
+          "hint": "The debut that defined the Hindi-film villain. Amrish Puri is Mogambo; Pran is the earlier generation of heavies."
+        },
+        {
+          "points": 200,
+          "id": "tv-m5",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Friends is set mainly in…",
+          "options": [
+            "Los Angeles",
+            "New York",
+            "Chicago",
+            "Boston"
+          ],
+          "correct": 1,
+          "hint": "Manhattan apartments and the coffee shop. LA is the west-coast trap; Chicago/Boston are other US TV defaults."
+        },
+        {
+          "points": 300,
+          "id": "tv-h1",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Sholay was directed by…",
+          "options": [
+            "Manmohan Desai",
+            "Ramesh Sippy",
+            "Yash Chopra",
+            "Prakash Mehra"
+          ],
+          "correct": 1,
+          "hint": "1975. Yash Chopra is Waqt/Deewaar-era but not this one; Manmohan Desai is Amar Akbar Anthony; Prakash Mehra is the Bachchan masala films like Zanjeer."
+        },
+        {
+          "points": 300,
+          "id": "tv-h2",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "In Squid Game, Seong Gi-hun’s player number is…",
+          "options": [
+            "001",
+            "067",
+            "218",
+            "456"
+          ],
+          "correct": 3,
+          "hint": "Gi-hun’s number across seasons. 001 is the old man; 067 is Kang Sae-byeok; 218 is Sang-woo."
+        },
+        {
+          "points": 300,
+          "id": "tv-h3",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Inception’s last shot famously holds on a…",
+          "options": [
+            "Chess piece",
+            "Spinning top",
+            "Wedding ring",
+            "Dream-share case"
+          ],
+          "correct": 1,
+          "hint": "Cobb’s totem, cut before we see if it falls. Chess piece is a common puzzle-movie guess; the ring is Mal’s, not the last image."
+        },
+        {
+          "points": 300,
+          "id": "tv-h4",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Office (US) awards night is called the…",
+          "options": [
+            "Grundle Awards",
+            "Dundies",
+            "Scranton Emmys",
+            "Paper Clips"
+          ],
+          "correct": 1,
+          "hint": "Dunder Mifflin awards night — an invented word, not Emmys. Michael hosts; Pam designed the trophy."
+        },
+        {
+          "points": 300,
+          "id": "tv-h5",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "KGF’s Rocky’s birth name is Raja Krishnappa…",
+          "options": [
+            "Gowda",
+            "Bairya",
+            "Reddy",
+            "Naidu"
+          ],
+          "correct": 1,
+          "hint": "Raja Krishnappa Bairya — the full birth name in KGF lore. Gowda/Reddy/Naidu are real south-Indian surnames used as traps."
+        },
+        {
+          "points": 300,
+          "id": "tv-h6",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Pathaan’s RAW handler is played by…",
+          "options": [
+            "Dimple Kapadia",
+            "Sushmita Sen",
+            "Tabu",
+            "Rani Mukerji"
+          ],
+          "correct": 0,
+          "hint": "Nandini Grewal, also called Jim. Tabu and Rani show up elsewhere in the YRF spy universe; Sushmita is the extra trap."
+        },
+        {
+          "points": 300,
+          "id": "tv-h7",
+          "category": "screen",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Harry Potter’s phoenix (Dumbledore’s) is named…",
+          "options": [
+            "Hedwig",
+            "Fawkes",
+            "Errol",
+            "Crookshanks"
+          ],
+          "correct": 1,
+          "hint": "Dumbledore’s bird. Hedwig is Harry’s owl; Errol is the Weasleys’ owl; Crookshanks is Hermione’s cat."
+        }
+      ]
+    },
+    {
+      "id": "general",
+      "name": "General Knowledge",
+      "color": "#2ecc71",
+      "questions": [
+        {
+          "points": 100,
+          "id": "gn-e1",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "How many Union Territories does India currently have?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "6"
+          ],
+          "correct": 1,
+          "hint": "After J&K became UTs in 2019 and Dadra merged with Daman & Diu: 8 UTs and 28 states. If stuck, say “count after Article 370.”"
+        },
+        {
+          "points": 100,
+          "id": "gn-e2",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "A cricket pitch is how many yards long?",
+          "options": [
+            "18",
+            "20",
+            "22",
+            "24"
+          ],
+          "correct": 2,
+          "hint": "Popping crease to popping crease. 20 is the round-number sports trap; 22 is the one every scorer knows."
+        },
+        {
+          "points": 100,
+          "id": "gn-e3",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "India officially runs on how many time zones?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "5 like the US"
+          ],
+          "correct": 0,
+          "hint": "One IST, UTC+5:30, whole country. The US has several; India does not split the Northeast officially."
+        },
+        {
+          "points": 200,
+          "id": "gn-m1",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The smallest prime number is…",
+          "options": [
+            "0",
+            "1",
+            "2",
+            "3"
+          ],
+          "correct": 2,
+          "hint": "Only even prime. 0 and 1 are not prime by definition — that’s the school-textbook trick."
+        },
+        {
+          "points": 200,
+          "id": "gn-m2",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which language has the most native speakers worldwide?",
+          "options": [
+            "English",
+            "Hindi",
+            "Mandarin Chinese",
+            "Spanish"
+          ],
+          "correct": 2,
+          "hint": "Most first-language speakers. English wins total speakers once you add second-language; the question is native."
+        },
+        {
+          "points": 200,
+          "id": "gn-m3",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "How many minutes are in 24 hours?",
+          "options": [
+            "1200",
+            "1440",
+            "1480",
+            "2400"
+          ],
+          "correct": 1,
+          "hint": "24 × 60. 2400 is the digital-clock trap; 1200 is half a day in minutes."
+        },
+        {
+          "points": 200,
+          "id": "gn-m4",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "A standard piano has how many keys?",
+          "options": [
+            "76",
+            "88",
+            "92",
+            "97"
+          ],
+          "correct": 1,
+          "hint": "52 white + 36 black. 76 shows up on some electric keyboards; concert grands are 88."
+        },
+        {
+          "points": 200,
+          "id": "gn-m5",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "India’s national aquatic animal is the…",
+          "options": [
+            "Ganges river dolphin",
+            "Olive ridley turtle",
+            "Whale shark",
+            "Gharial"
+          ],
+          "correct": 0,
+          "hint": "The susu of the Ganga. Gharial is a crocodile; olive ridley is a turtle; whale shark is a fish."
+        },
+        {
+          "points": 300,
+          "id": "gn-h1",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A fortnight is how many days?",
+          "options": [
+            "7",
+            "10",
+            "14",
+            "15"
+          ],
+          "correct": 2,
+          "hint": "Fourteen nights. 15 is a paksha / lunar-calendar trap; 7 is just a week."
+        },
+        {
+          "points": 300,
+          "id": "gn-h2",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The SI unit of luminous intensity is the…",
+          "options": [
+            "Lumen",
+            "Lux",
+            "Candela",
+            "Watt"
+          ],
+          "correct": 2,
+          "hint": "Candela is the SI base unit. Lumen is luminous flux; lux is lumens per square metre; watt is power."
+        },
+        {
+          "points": 300,
+          "id": "gn-h3",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The RBI was established in…",
+          "options": [
+            "1921",
+            "1935",
+            "1947",
+            "1950"
+          ],
+          "correct": 1,
+          "hint": "Reserve Bank started 1 April 1935; nationalised later. 1947 is Independence; 1950 is the Republic."
+        },
+        {
+          "points": 300,
+          "id": "gn-h4",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The NATO phonetic word for Q is…",
+          "options": [
+            "Queen",
+            "Quebec",
+            "Quasar",
+            "Quill"
+          ],
+          "correct": 1,
+          "hint": "Alpha Bravo Charlie… Quebec. Queen is the civilian guess; say “the Canadian city” if they’re stuck."
+        },
+        {
+          "points": 300,
+          "id": "gn-h5",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A nonagon has how many sides?",
+          "options": [
+            "7",
+            "8",
+            "9",
+            "11"
+          ],
+          "correct": 2,
+          "hint": "Nona = nine. Heptagon 7, octagon 8, hendecagon 11. If stuck, say “same prefix as noon and November’s ninth month energy.”"
+        },
+        {
+          "points": 300,
+          "id": "gn-h6",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The original Indian Constitution had how many schedules?",
+          "options": [
+            "8",
+            "10",
+            "12",
+            "22"
+          ],
+          "correct": 0,
+          "hint": "1950 original: 8 schedules, 395 articles. It has 12 schedules now — that’s the trap for people who memorised the current book."
+        },
+        {
+          "points": 300,
+          "id": "gn-h7",
+          "category": "general",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Avogadro’s number is about…",
+          "options": [
+            "3.14 × 10^8",
+            "6.022 × 10^23",
+            "9.81 × 10^9",
+            "1.6 × 10^-19"
+          ],
+          "correct": 1,
+          "hint": "Particles per mole. 3.14 is pi; 9.81 is g; 1.6×10^-19 is the electron charge."
+        }
+      ]
+    },
+    {
+      "id": "common-sense",
+      "name": "Common Sense",
+      "color": "#1abc9c",
+      "questions": [
+        {
+          "points": 100,
+          "id": "cs-e1",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "In India you drive on the…",
+          "options": [
+            "Right",
+            "Left",
+            "Right on highways only",
+            "Left in metros, right elsewhere"
+          ],
+          "correct": 1,
+          "hint": "British colonial leftover, same as UK. US and most of Europe drive on the right."
+        },
+        {
+          "points": 100,
+          "id": "cs-e2",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "India’s single emergency number meant to replace 100/101/102 is…",
+          "options": [
+            "108",
+            "112",
+            "911",
+            "1008"
+          ],
+          "correct": 1,
+          "hint": "EU-style single number. 108 is still ambulance in many states; 911 is the US; 100 is police old-school."
+        },
+        {
+          "points": 100,
+          "id": "cs-e3",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "A red traffic light means you should…",
+          "options": [
+            "Slow and go if empty",
+            "Stop",
+            "Stop, honk, then go",
+            "Treat it as a yield"
+          ],
+          "correct": 1,
+          "hint": "Red means stop, full stop. An empty junction is not a yield in the rulebook."
+        },
+        {
+          "points": 200,
+          "id": "cs-m1",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "A swollen phone battery should be…",
+          "options": [
+            "Charged overnight to flatten it",
+            "Taken out of use and replaced",
+            "Frozen then reused",
+            "Pierced to vent gas"
+          ],
+          "correct": 1,
+          "hint": "Swelling is a fire risk. Do not charge it, freeze it, or puncture it — retire the phone."
+        },
+        {
+          "points": 200,
+          "id": "cs-m2",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which of these is unsafe in a microwave?",
+          "options": [
+            "Microwave-safe glass",
+            "Steel katori",
+            "Plain ceramic with no metal trim",
+            "Microwave-safe plastic lid ajar"
+          ],
+          "correct": 1,
+          "hint": "Metal arcs and sparks. Glass and ceramic without metal trim are fine; a steel bowl is not."
+        },
+        {
+          "points": 200,
+          "id": "cs-m3",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Bleach mixed with toilet-cleaner acid can release…",
+          "options": [
+            "Nitrogen",
+            "Chlorine gas",
+            "Only steam",
+            "Harmless CO2"
+          ],
+          "correct": 1,
+          "hint": "Never mix bleach and acid cleaners. The gas is chlorine — hospital-grade nasty, not “just steam.”"
+        },
+        {
+          "points": 200,
+          "id": "cs-m4",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "For a nosebleed, first…",
+          "options": [
+            "Tilt the head far back",
+            "Pinch the soft nose and lean slightly forward",
+            "Lie flat on the back",
+            "Sniff steam"
+          ],
+          "correct": 1,
+          "hint": "Head back makes you swallow blood. Pinch the soft part, sit up, lean a little forward."
+        },
+        {
+          "points": 200,
+          "id": "cs-m5",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "If you overtake the runner in 2nd place, you are now in…",
+          "options": [
+            "1st",
+            "2nd",
+            "3rd",
+            "joint 1st"
+          ],
+          "correct": 1,
+          "hint": "You passed the person who was second, so you take their place — still behind first. Classic lateral-thinking trap."
+        },
+        {
+          "points": 300,
+          "id": "cs-h1",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Adult CPR compression-to-breath ratio (standard) is…",
+          "options": [
+            "15:2",
+            "30:2",
+            "50:2",
+            "5:1"
+          ],
+          "correct": 1,
+          "hint": "Current AHA/ILCOR adult CPR: 30 compressions, 2 breaths. 15:2 is the older two-rescuer memory people still quote."
+        },
+        {
+          "points": 300,
+          "id": "cs-h2",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A lithium battery fire should NOT be fought first with…",
+          "options": [
+            "Sand / Class D approach",
+            "A hose of water as if it were wood",
+            "Letting it burn in a clear outdoor space if safe",
+            "A lid to smother a small contained fire"
+          ],
+          "correct": 1,
+          "hint": "Li-ion doesn’t behave like a wood fire. Don’t treat it as a garden hose job — isolate, sand/class-D thinking, or let a small outdoor fire burn if that’s the safer call."
+        },
+        {
+          "points": 300,
+          "id": "cs-h3",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "For a heat burn, first aid is…",
+          "options": [
+            "Ice cubes on the skin",
+            "Cool running water for about 20 minutes",
+            "Butter or toothpaste",
+            "A tight dry wrap immediately"
+          ],
+          "correct": 1,
+          "hint": "Cool running water, about 20 minutes. Not ice, not butter, not toothpaste — those make it worse."
+        },
+        {
+          "points": 300,
+          "id": "cs-h4",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "India currently uses daylight saving time…",
+          "options": [
+            "From April to October",
+            "Never, IST is year-round",
+            "Only in the Northeast",
+            "Only for railways"
+          ],
+          "correct": 1,
+          "hint": "IST does not spring forward. No DST, not even for railways or the Northeast."
+        },
+        {
+          "points": 300,
+          "id": "cs-h5",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "On a charge-only USB-C cable, what is missing versus a data cable?",
+          "options": [
+            "Power wires",
+            "Data wires",
+            "The outer jacket",
+            "The USB-C shell"
+          ],
+          "correct": 1,
+          "hint": "Charge-only cables skip the data pairs. Power still flows; files will not. The shell looks the same."
+        },
+        {
+          "points": 300,
+          "id": "cs-h6",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "For a choking infant who cannot cough, guidelines start with…",
+          "options": [
+            "Abdominal thrusts like an adult",
+            "Back blows then chest thrusts",
+            "Drinking water",
+            "Holding them upside down by the ankles only"
+          ],
+          "correct": 1,
+          "hint": "Infants: not adult Heimlich. Five back blows, five chest thrusts, repeat. Don’t hang them by the ankles as the plan."
+        },
+        {
+          "points": 300,
+          "id": "cs-h7",
+          "category": "common-sense",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "When jump-starting a car, the first clamp is usually…",
+          "options": [
+            "Black on the dead battery",
+            "Red on the dead battery’s positive",
+            "Red on the good car’s chassis",
+            "Black on both positives"
+          ],
+          "correct": 1,
+          "hint": "Red on the dead car’s positive first, then good car positive, then ground on the good car’s chassis. Never black on both positives."
+        }
+      ]
+    },
+    {
+      "id": "geography",
+      "name": "Geography",
+      "color": "#3498db",
+      "questions": [
+        {
+          "points": 100,
+          "id": "geo-e1",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "The capital of Karnataka is…",
+          "options": [
+            "Mysuru",
+            "Bengaluru",
+            "Hubballi",
+            "Mangaluru"
+          ],
+          "correct": 1,
+          "hint": "State capital. Mysuru is the cultural-capital energy; Hubballi and Mangaluru are big cities, not the capital."
+        },
+        {
+          "points": 100,
+          "id": "geo-e2",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Which of these is a Union Territory?",
+          "options": [
+            "Jaipur",
+            "Chandigarh",
+            "Lucknow",
+            "Bhopal"
+          ],
+          "correct": 1,
+          "hint": "Chandigarh is a UT and the shared capital of Punjab and Haryana. The other three are state capitals."
+        },
+        {
+          "points": 100,
+          "id": "geo-e3",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "The Godavari empties into the…",
+          "options": [
+            "Arabian Sea",
+            "Bay of Bengal",
+            "Gulf of Kutch",
+            "Palk Strait"
+          ],
+          "correct": 1,
+          "hint": "East-flowing peninsular river. Narmada and Tapi go west to the Arabian Sea — that’s the usual mix-up."
+        },
+        {
+          "points": 200,
+          "id": "geo-m1",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which of these rivers does NOT form a delta in India?",
+          "options": [
+            "Ganga",
+            "Godavari",
+            "Narmada",
+            "Mahanadi"
+          ],
+          "correct": 2,
+          "hint": "West-flowing rift river — estuary, not a big delta. Ganga, Godavari and Mahanadi all delta into the Bay of Bengal."
+        },
+        {
+          "points": 200,
+          "id": "geo-m2",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Australia’s capital is…",
+          "options": [
+            "Sydney",
+            "Melbourne",
+            "Canberra",
+            "Brisbane"
+          ],
+          "correct": 2,
+          "hint": "Purpose-built capital between Sydney and Melbourne so the two rivals wouldn’t fight. Those two are the famous cities, not the capital."
+        },
+        {
+          "points": 200,
+          "id": "geo-m3",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Palk Strait separates India from…",
+          "options": [
+            "Maldives",
+            "Sri Lanka",
+            "Myanmar",
+            "Indonesia"
+          ],
+          "correct": 1,
+          "hint": "Palk Strait / Adam’s Bridge, Tamil Nadu to Sri Lanka. Maldives is further southwest in the ocean."
+        },
+        {
+          "points": 200,
+          "id": "geo-m4",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The Tropic of Cancer does NOT pass through…",
+          "options": [
+            "Gujarat",
+            "Madhya Pradesh",
+            "Kerala",
+            "Rajasthan"
+          ],
+          "correct": 2,
+          "hint": "About 23.5°N: Gujarat, Rajasthan, MP, Chhattisgarh, Jharkhand, WB, Tripura. Kerala is too far south."
+        },
+        {
+          "points": 200,
+          "id": "geo-m5",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The highest peak wholly inside India among these is…",
+          "options": [
+            "Kangchenjunga",
+            "Nanda Devi",
+            "Everest",
+            "K2"
+          ],
+          "correct": 1,
+          "hint": "Highest peak entirely in India on this list. Kangchenjunga sits on the Nepal border; Everest and K2 are not wholly Indian."
+        },
+        {
+          "points": 300,
+          "id": "geo-h1",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Kazakhstan’s capital is…",
+          "options": [
+            "Almaty",
+            "Astana",
+            "Tashkent",
+            "Bishkek"
+          ],
+          "correct": 1,
+          "hint": "Astana, briefly Nur-Sultan 2019–2022, now Astana again. Almaty is the old capital; Tashkent is Uzbekistan; Bishkek is Kyrgyzstan."
+        },
+        {
+          "points": 300,
+          "id": "geo-h2",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Which African country has Spanish as an official language?",
+          "options": [
+            "Angola",
+            "Equatorial Guinea",
+            "Mozambique",
+            "Namibia"
+          ],
+          "correct": 1,
+          "hint": "Tiny Central African country, Spanish colonial leftover. Angola and Mozambique are Portuguese; Namibia is English."
+        },
+        {
+          "points": 300,
+          "id": "geo-h3",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Lake Titicaca is shared by Peru and…",
+          "options": [
+            "Chile",
+            "Bolivia",
+            "Ecuador",
+            "Argentina"
+          ],
+          "correct": 1,
+          "hint": "Andean lake on the Peru–Bolivia border. Chile is further west/south; Ecuador is further north."
+        },
+        {
+          "points": 300,
+          "id": "geo-h4",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Strait of Hormuz lies mainly between Iran and…",
+          "options": [
+            "Saudi Arabia",
+            "Oman (Musandam)",
+            "Pakistan",
+            "Yemen"
+          ],
+          "correct": 1,
+          "hint": "South shore is Oman’s Musandam exclave, not Saudi’s main Gulf coast. If stuck, say “the country on the tip of the Arabian peninsula’s north spike.”"
+        },
+        {
+          "points": 300,
+          "id": "geo-h5",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The world’s highest de-facto capital city is…",
+          "options": [
+            "Quito",
+            "La Paz",
+            "Thimphu",
+            "Bogotá"
+          ],
+          "correct": 1,
+          "hint": "Bolivia’s seat of government, around 3,650 m. Quito is high but lower; Thimphu and Bogotá are also altitude cities, not the record."
+        },
+        {
+          "points": 300,
+          "id": "geo-h6",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Danube empties into the…",
+          "options": [
+            "Adriatic Sea",
+            "Black Sea",
+            "Aegean Sea",
+            "Baltic Sea"
+          ],
+          "correct": 1,
+          "hint": "Danube delta in Romania/Ukraine. Adriatic is Italy’s east coast; Aegean is Greece; Baltic is the north."
+        },
+        {
+          "points": 300,
+          "id": "geo-h7",
+          "category": "geography",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Which of these is NOT landlocked?",
+          "options": [
+            "Bolivia",
+            "Paraguay",
+            "Uruguay",
+            "Chad"
+          ],
+          "correct": 2,
+          "hint": "Uruguay has an Atlantic coastline. Bolivia, Paraguay and Chad have no sea of their own."
+        }
+      ]
+    },
+    {
+      "id": "pixel",
+      "name": "Guess the Pixelated Flag",
+      "color": "#8e44ad",
+      "questions": [
+        {
+          "points": 100,
+          "id": "fl-e1",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "easy",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-japan.svg",
+          "pixelate": true,
+          "pixelBlocks": 24,
+          "options": [
+            "China",
+            "Japan",
+            "South Korea",
+            "Bangladesh"
+          ],
+          "correct": 1,
+          "hint": "A red disc on white. Bangladesh has a red disc too, but on green."
+        },
+        {
+          "points": 100,
+          "id": "fl-e2",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "easy",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-germany.svg",
+          "pixelate": true,
+          "pixelBlocks": 24,
+          "options": [
+            "Belgium",
+            "Germany",
+            "Spain",
+            "Uganda"
+          ],
+          "correct": 1,
+          "hint": "Black, red, gold in horizontal stripes. Belgium uses the same colours but vertically."
+        },
+        {
+          "points": 100,
+          "id": "fl-e3",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "easy",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-italy.svg",
+          "pixelate": true,
+          "pixelBlocks": 24,
+          "options": [
+            "Ireland",
+            "Mexico",
+            "Italy",
+            "Hungary"
+          ],
+          "correct": 2,
+          "hint": "Green, white, red vertical. Mexico adds an eagle; Ireland swaps red for orange."
+        },
+        {
+          "points": 200,
+          "id": "fl-m1",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "medium",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-sweden.svg",
+          "pixelate": true,
+          "pixelBlocks": 36,
+          "options": [
+            "Norway",
+            "Finland",
+            "Sweden",
+            "Denmark"
+          ],
+          "correct": 2,
+          "hint": "A yellow Nordic cross on blue. Finland is blue on white; Denmark and Norway are red."
+        },
+        {
+          "points": 200,
+          "id": "fl-m2",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "medium",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-switzerland.svg",
+          "pixelate": true,
+          "pixelBlocks": 36,
+          "options": [
+            "Denmark",
+            "Switzerland",
+            "Georgia",
+            "Austria"
+          ],
+          "correct": 1,
+          "hint": "One of only two square national flags. Denmark’s cross runs off the edges."
+        },
+        {
+          "points": 200,
+          "id": "fl-m3",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "medium",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-ukraine.svg",
+          "pixelate": true,
+          "pixelBlocks": 36,
+          "options": [
+            "Sweden",
+            "Ukraine",
+            "Kazakhstan",
+            "Romania"
+          ],
+          "correct": 1,
+          "hint": "Blue sky over a wheat field: blue above yellow."
+        },
+        {
+          "points": 200,
+          "id": "fl-m4",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "medium",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-bangladesh.svg",
+          "pixelate": true,
+          "pixelBlocks": 36,
+          "options": [
+            "Japan",
+            "Palau",
+            "Bangladesh",
+            "Pakistan"
+          ],
+          "correct": 2,
+          "hint": "A red disc set slightly left of centre on green. Palau’s disc is yellow on blue."
+        },
+        {
+          "points": 200,
+          "id": "fl-m5",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "medium",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-greece.svg",
+          "pixelate": true,
+          "pixelBlocks": 30,
+          "options": [
+            "Greece",
+            "Uruguay",
+            "Israel",
+            "Finland"
+          ],
+          "correct": 0,
+          "hint": "Nine blue and white stripes with a cross in the corner. Uruguay has a sun."
+        },
+        {
+          "points": 300,
+          "id": "fl-h1",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "hard",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-ireland.svg",
+          "pixelate": true,
+          "pixelBlocks": 48,
+          "options": [
+            "Côte d’Ivoire",
+            "Ireland",
+            "India",
+            "Italy"
+          ],
+          "correct": 1,
+          "hint": "Green at the hoist, then white, then orange. Côte d’Ivoire is the mirror image."
+        },
+        {
+          "points": 300,
+          "id": "fl-h2",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "hard",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-nigeria.svg",
+          "pixelate": true,
+          "pixelBlocks": 48,
+          "options": [
+            "Pakistan",
+            "Nigeria",
+            "Saudi Arabia",
+            "Algeria"
+          ],
+          "correct": 1,
+          "hint": "Green, white, green in vertical bands, no emblem."
+        },
+        {
+          "points": 300,
+          "id": "fl-h3",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "hard",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-colombia.svg",
+          "pixelate": true,
+          "pixelBlocks": 48,
+          "options": [
+            "Ecuador",
+            "Venezuela",
+            "Colombia",
+            "Bolivia"
+          ],
+          "correct": 2,
+          "hint": "Yellow takes the top half. Ecuador adds a coat of arms; Venezuela has equal stripes and stars."
+        },
+        {
+          "points": 300,
+          "id": "fl-h4",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "hard",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-thailand.svg",
+          "pixelate": true,
+          "pixelBlocks": 48,
+          "options": [
+            "Costa Rica",
+            "Thailand",
+            "Netherlands",
+            "Laos"
+          ],
+          "correct": 1,
+          "hint": "Red, white, a double-height blue band, white, red. Costa Rica swaps blue and red."
+        },
+        {
+          "points": 300,
+          "id": "fl-h5",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "hard",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-estonia.svg",
+          "pixelate": true,
+          "pixelBlocks": 52,
+          "options": [
+            "Estonia",
+            "Botswana",
+            "Latvia",
+            "Finland"
+          ],
+          "correct": 0,
+          "hint": "Blue, black, white. Remember it as sky, earth and snow."
+        },
+        {
+          "points": 300,
+          "id": "fl-h6",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "hard",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-lithuania.svg",
+          "pixelate": true,
+          "pixelBlocks": 52,
+          "options": [
+            "Bolivia",
+            "Ghana",
+            "Lithuania",
+            "Myanmar"
+          ],
+          "correct": 2,
+          "hint": "Yellow, green, red horizontal with no emblem. Bolivia runs red, yellow, green."
+        },
+        {
+          "points": 300,
+          "id": "fl-h7",
+          "category": "pixel",
+          "type": "visual",
+          "difficulty": "hard",
+          "question": "Which country’s flag is this?",
+          "image": "/media/flags/flag-austria.svg",
+          "pixelate": true,
+          "pixelBlocks": 52,
+          "options": [
+            "Latvia",
+            "Austria",
+            "Peru",
+            "Lebanon"
+          ],
+          "correct": 1,
+          "hint": "Red, white, red horizontal with equal bands. Latvia’s red is darker and its white band thinner."
+        }
+      ]
+    },
+    {
+      "id": "food",
+      "name": "Food & Drink",
+      "color": "#ef6f6c",
+      "questions": [
+        {
+          "points": 100,
+          "id": "fd-e1",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Sushi originally comes from which country?",
+          "options": [
+            "China",
+            "Japan",
+            "Korea",
+            "Thailand"
+          ],
+          "correct": 1,
+          "hint": "Japan. The idea of fermenting fish with rice travelled from Southeast Asia, but sushi as we know it is Japanese."
+        },
+        {
+          "points": 100,
+          "id": "fd-e2",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Guacamole is mainly made from…",
+          "options": [
+            "Peas",
+            "Avocado",
+            "Cucumber",
+            "Green chilli"
+          ],
+          "correct": 1,
+          "hint": "Mashed avocado with lime, onion and chilli."
+        },
+        {
+          "points": 100,
+          "id": "fd-e3",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Paneer is a type of…",
+          "options": [
+            "Cheese",
+            "Bread",
+            "Lentil",
+            "Rice"
+          ],
+          "correct": 0,
+          "hint": "A fresh, unaged cheese made by curdling milk."
+        },
+        {
+          "points": 200,
+          "id": "fd-m1",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which country produces the most coffee in the world?",
+          "options": [
+            "Colombia",
+            "Brazil",
+            "Vietnam",
+            "Ethiopia"
+          ],
+          "correct": 1,
+          "hint": "Brazil, by a long way. Vietnam is second."
+        },
+        {
+          "points": 200,
+          "id": "fd-m2",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Marzipan is made mainly from which nut?",
+          "options": [
+            "Cashew",
+            "Almond",
+            "Pistachio",
+            "Walnut"
+          ],
+          "correct": 1,
+          "hint": "Ground almonds and sugar."
+        },
+        {
+          "points": 200,
+          "id": "fd-m3",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Saffron comes from which part of the crocus flower?",
+          "options": [
+            "Petals",
+            "Stigmas",
+            "Seeds",
+            "Roots"
+          ],
+          "correct": 1,
+          "hint": "The dried red stigmas, picked by hand. That is why it is so expensive."
+        },
+        {
+          "points": 200,
+          "id": "fd-m4",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Espresso with steamed milk and foam in roughly equal thirds is a…",
+          "options": [
+            "Latte",
+            "Cappuccino",
+            "Americano",
+            "Macchiato"
+          ],
+          "correct": 1,
+          "hint": "Cappuccino. A latte has much more milk; a macchiato just a spot."
+        },
+        {
+          "points": 200,
+          "id": "fd-m5",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Pizza Margherita is most associated with which Italian city?",
+          "options": [
+            "Rome",
+            "Naples",
+            "Milan",
+            "Venice"
+          ],
+          "correct": 1,
+          "hint": "Naples, the home of Neapolitan pizza."
+        },
+        {
+          "points": 300,
+          "id": "fd-h1",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Japanese umeboshi are pickled…",
+          "options": [
+            "Plums",
+            "Cherries",
+            "Persimmons",
+            "Yuzu"
+          ],
+          "correct": 0,
+          "hint": "Ume is usually translated as plum, although it is closer to an apricot."
+        },
+        {
+          "points": 300,
+          "id": "fd-h2",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Scoville scale measures…",
+          "options": [
+            "Sweetness",
+            "Chilli heat",
+            "Acidity",
+            "Salt content"
+          ],
+          "correct": 1,
+          "hint": "How hot a chilli is, based on its capsaicin."
+        },
+        {
+          "points": 300,
+          "id": "fd-h3",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Which country grows the most mangoes?",
+          "options": [
+            "India",
+            "Mexico",
+            "Thailand",
+            "Brazil"
+          ],
+          "correct": 0,
+          "hint": "India grows roughly 40 percent of the world’s mangoes."
+        },
+        {
+          "points": 300,
+          "id": "fd-h4",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Tempura was introduced to Japan by traders from…",
+          "options": [
+            "Portugal",
+            "The Netherlands",
+            "China",
+            "Spain"
+          ],
+          "correct": 0,
+          "hint": "Portuguese missionaries and traders in the 16th century."
+        },
+        {
+          "points": 300,
+          "id": "fd-h5",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Traditional Japanese sake is brewed from…",
+          "options": [
+            "Barley",
+            "Rice",
+            "Wheat",
+            "Millet"
+          ],
+          "correct": 1,
+          "hint": "Polished rice, koji mould and water."
+        },
+        {
+          "points": 300,
+          "id": "fd-h6",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Gruyère cheese comes from which country?",
+          "options": [
+            "France",
+            "Switzerland",
+            "Italy",
+            "The Netherlands"
+          ],
+          "correct": 1,
+          "hint": "Switzerland, named after the town of Gruyères."
+        },
+        {
+          "points": 300,
+          "id": "fd-h7",
+          "category": "food",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Vindaloo’s name comes from a Portuguese dish of meat cooked in wine and…",
+          "options": [
+            "Garlic",
+            "Ginger",
+            "Onion",
+            "Potato"
+          ],
+          "correct": 0,
+          "hint": "Carne de vinha d’alhos: meat in wine and garlic. It has nothing to do with potatoes (aloo)."
+        }
+      ]
+    },
+    {
+      "id": "nature",
+      "name": "Animals & Nature",
+      "color": "#84cc16",
+      "questions": [
+        {
+          "points": 100,
+          "id": "nt-e1",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "What is the largest animal on Earth?",
+          "options": [
+            "African elephant",
+            "Blue whale",
+            "Giraffe",
+            "Sperm whale"
+          ],
+          "correct": 1,
+          "hint": "The blue whale, the largest animal known to have lived."
+        },
+        {
+          "points": 100,
+          "id": "nt-e2",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "How many legs does a spider have?",
+          "options": [
+            "6",
+            "8",
+            "10",
+            "12"
+          ],
+          "correct": 1,
+          "hint": "Eight. Insects have six."
+        },
+        {
+          "points": 100,
+          "id": "nt-e3",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "A baby kangaroo is called a…",
+          "options": [
+            "Cub",
+            "Joey",
+            "Kid",
+            "Pup"
+          ],
+          "correct": 1,
+          "hint": "A joey."
+        },
+        {
+          "points": 200,
+          "id": "nt-m1",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which bird can fly backwards?",
+          "options": [
+            "Hummingbird",
+            "Swift",
+            "Kingfisher",
+            "Sparrow"
+          ],
+          "correct": 0,
+          "hint": "The hummingbird. Its wings beat in a figure of eight."
+        },
+        {
+          "points": 200,
+          "id": "nt-m2",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "What is the fastest land animal?",
+          "options": [
+            "Lion",
+            "Cheetah",
+            "Pronghorn",
+            "Greyhound"
+          ],
+          "correct": 1,
+          "hint": "The cheetah, at around 100 km/h in short bursts."
+        },
+        {
+          "points": 200,
+          "id": "nt-m3",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Plants take in which gas from the air for photosynthesis?",
+          "options": [
+            "Oxygen",
+            "Carbon dioxide",
+            "Nitrogen",
+            "Hydrogen"
+          ],
+          "correct": 1,
+          "hint": "Carbon dioxide in, oxygen out."
+        },
+        {
+          "points": 200,
+          "id": "nt-m4",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "How many hearts does an octopus have?",
+          "options": [
+            "1",
+            "2",
+            "3",
+            "4"
+          ],
+          "correct": 2,
+          "hint": "Three: two pump blood through the gills, one through the body."
+        },
+        {
+          "points": 200,
+          "id": "nt-m5",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which is the largest species of big cat?",
+          "options": [
+            "Lion",
+            "Tiger",
+            "Jaguar",
+            "Leopard"
+          ],
+          "correct": 1,
+          "hint": "The tiger, Siberian tigers especially."
+        },
+        {
+          "points": 300,
+          "id": "nt-h1",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A group of crows is traditionally called a…",
+          "options": [
+            "Murder",
+            "Parliament",
+            "Pride",
+            "Gaggle"
+          ],
+          "correct": 0,
+          "hint": "A murder of crows. A parliament is owls."
+        },
+        {
+          "points": 300,
+          "id": "nt-h2",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Which plant produces the largest seed in the world?",
+          "options": [
+            "Coconut palm",
+            "Coco de mer",
+            "Baobab",
+            "Durian"
+          ],
+          "correct": 1,
+          "hint": "The coco de mer of the Seychelles. Its seed can weigh over 15 kg."
+        },
+        {
+          "points": 300,
+          "id": "nt-h3",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "What is the only mammal capable of true powered flight?",
+          "options": [
+            "Flying squirrel",
+            "Bat",
+            "Sugar glider",
+            "Colugo"
+          ],
+          "correct": 1,
+          "hint": "The bat. The others glide."
+        },
+        {
+          "points": 300,
+          "id": "nt-h4",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The tallest living tree species is the…",
+          "options": [
+            "Giant sequoia",
+            "Coast redwood",
+            "Douglas fir",
+            "Mountain ash"
+          ],
+          "correct": 1,
+          "hint": "Coast redwood. The giant sequoia is the most massive, not the tallest."
+        },
+        {
+          "points": 300,
+          "id": "nt-h5",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Which land mammal has the longest pregnancy?",
+          "options": [
+            "Elephant",
+            "Rhinoceros",
+            "Giraffe",
+            "Camel"
+          ],
+          "correct": 0,
+          "hint": "The elephant: about 22 months."
+        },
+        {
+          "points": 300,
+          "id": "nt-h6",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Challenger Deep, the deepest known point in the ocean, is in which ocean?",
+          "options": [
+            "Atlantic",
+            "Pacific",
+            "Indian",
+            "Arctic"
+          ],
+          "correct": 1,
+          "hint": "The Pacific, in the Mariana Trench."
+        },
+        {
+          "points": 300,
+          "id": "nt-h7",
+          "category": "nature",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Which of these is NOT a bear?",
+          "options": [
+            "Sun bear",
+            "Koala",
+            "Sloth bear",
+            "Spectacled bear"
+          ],
+          "correct": 1,
+          "hint": "The koala is a marsupial."
+        }
+      ]
+    },
+    {
+      "id": "science",
+      "name": "Science",
+      "color": "#27ae60",
+      "questions": [
+        {
+          "points": 100,
+          "id": "sc-e1",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Which planet is the hottest in the Solar System?",
+          "options": [
+            "Mercury",
+            "Venus",
+            "Mars",
+            "Jupiter"
+          ],
+          "correct": 1,
+          "hint": "Greenhouse runaway — hotter than Mercury even though it is further from the Sun. Mercury is closest, not hottest."
+        },
+        {
+          "points": 100,
+          "id": "sc-e2",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Most of Earth’s dry atmosphere by volume is…",
+          "options": [
+            "Oxygen",
+            "Nitrogen",
+            "Carbon dioxide",
+            "Argon"
+          ],
+          "correct": 1,
+          "hint": "About 78% nitrogen, 21% oxygen. People guess oxygen; CO2 is a trace gas they overestimate."
+        },
+        {
+          "points": 100,
+          "id": "sc-e3",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "H2O2 is…",
+          "options": [
+            "Water",
+            "Hydrogen peroxide",
+            "Ozone",
+            "Heavy water"
+          ],
+          "correct": 1,
+          "hint": "Water with an extra oxygen — the brown-bottle disinfectant. Ozone is O3; heavy water is D2O."
+        },
+        {
+          "points": 200,
+          "id": "sc-m1",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The chemical symbol for gold is…",
+          "options": [
+            "Ag",
+            "Au",
+            "Gd",
+            "Go"
+          ],
+          "correct": 1,
+          "hint": "From Latin aurum. Ag is silver (argentum); Gd is gadolinium; Go is not an element."
+        },
+        {
+          "points": 200,
+          "id": "sc-m2",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "ISRO’s 2023 lunar landing was…",
+          "options": [
+            "Chandrayaan-2",
+            "Chandrayaan-3",
+            "Gaganyaan",
+            "Aditya-L1"
+          ],
+          "correct": 1,
+          "hint": "2023 soft landing near the south pole. Chandrayaan-2’s lander crashed; Gaganyaan is crew; Aditya-L1 is the Sun mission."
+        },
+        {
+          "points": 200,
+          "id": "sc-m3",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "An adult human skeleton has about how many bones?",
+          "options": [
+            "186",
+            "206",
+            "270",
+            "300"
+          ],
+          "correct": 1,
+          "hint": "Adult count is about 206. Babies start around 270 that fuse as they grow — that’s the 270 trap."
+        },
+        {
+          "points": 200,
+          "id": "sc-m4",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Which particle carries a negative charge?",
+          "options": [
+            "Proton",
+            "Neutron",
+            "Electron",
+            "Photon"
+          ],
+          "correct": 2,
+          "hint": "Electron is negative. Proton plus, neutron zero, photon no charge."
+        },
+        {
+          "points": 200,
+          "id": "sc-m5",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Vitamin C is also called…",
+          "options": [
+            "Retinol",
+            "Ascorbic acid",
+            "Thiamine",
+            "Cobalamin"
+          ],
+          "correct": 1,
+          "hint": "Ascorbic acid. Retinol is A; thiamine is B1; cobalamin is B12."
+        },
+        {
+          "points": 300,
+          "id": "sc-h1",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A typical human cell has how many chromosomes?",
+          "options": [
+            "23",
+            "46",
+            "48",
+            "92"
+          ],
+          "correct": 1,
+          "hint": "23 pairs = 46. 23 is the haploid count in sperm or egg; 48 is a chimpanzee-ish trap."
+        },
+        {
+          "points": 300,
+          "id": "sc-h2",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "In DNA, adenine pairs with…",
+          "options": [
+            "Guanine",
+            "Cytosine",
+            "Thymine",
+            "Uracil"
+          ],
+          "correct": 2,
+          "hint": "A with T, C with G. Uracil replaces thymine in RNA — that’s the trap for people who remember base pairing loosely."
+        },
+        {
+          "points": 300,
+          "id": "sc-h3",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Absolute zero is…",
+          "options": [
+            "0°C",
+            "-273.15°C",
+            "-459°C",
+            "-100°C"
+          ],
+          "correct": 1,
+          "hint": "Zero kelvin, −273.15°C. −459 is roughly zero on the Fahrenheit scale, not Celsius."
+        },
+        {
+          "points": 300,
+          "id": "sc-h4",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "A light-year measures…",
+          "options": [
+            "Time",
+            "Distance",
+            "Brightness",
+            "Mass"
+          ],
+          "correct": 1,
+          "hint": "How far light travels in a year — a distance, not a duration. The name is the trap."
+        },
+        {
+          "points": 300,
+          "id": "sc-h5",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Mitochondrial DNA in humans is inherited from…",
+          "options": [
+            "Both parents equally",
+            "The mother",
+            "The father",
+            "Random grandparent"
+          ],
+          "correct": 1,
+          "hint": "mtDNA comes with the egg. Father’s mitochondria in the sperm usually don’t persist."
+        },
+        {
+          "points": 300,
+          "id": "sc-h6",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The heaviest element that still occurs in significant amounts in nature is generally…",
+          "options": [
+            "Lead",
+            "Uranium",
+            "Plutonium",
+            "Fermium"
+          ],
+          "correct": 1,
+          "hint": "Heaviest element found in decent natural abundance. Plutonium is mostly made in reactors; fermium is synthetic; lead is heavy but not the heaviest."
+        },
+        {
+          "points": 300,
+          "id": "sc-h7",
+          "category": "science",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Sound travels fastest through…",
+          "options": [
+            "Air",
+            "Water",
+            "Steel",
+            "Outer space vacuum"
+          ],
+          "correct": 2,
+          "hint": "Fastest in solids, slower in liquids, slowest in gases, silent in vacuum. Steel beats water; water beats air."
+        }
+      ]
+    },
+    {
+      "id": "history-myths",
+      "name": "History & Myths",
+      "color": "#c0392b",
+      "questions": [
+        {
+          "points": 100,
+          "id": "hm-e1",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "Jana Gana Mana was written by…",
+          "options": [
+            "Bankim Chandra Chatterjee",
+            "Rabindranath Tagore",
+            "Muhammad Iqbal",
+            "Subramania Bharati"
+          ],
+          "correct": 1,
+          "hint": "Nobel laureate, also wrote Amar Shonar Bangla. Bankim wrote Vande Mataram; Iqbal wrote Saare Jahan Se Achha."
+        },
+        {
+          "points": 100,
+          "id": "hm-e2",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "The last Mughal emperor was…",
+          "options": [
+            "Aurangzeb",
+            "Bahadur Shah Zafar",
+            "Akbar II",
+            "Shah Alam II"
+          ],
+          "correct": 1,
+          "hint": "1857, exiled to Rangoon. Aurangzeb is much earlier; Akbar II and Shah Alam II are the late Mughals just before him."
+        },
+        {
+          "points": 100,
+          "id": "hm-e3",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "easy",
+          "question": "The Ramayana’s exile of Rama lasts how many years?",
+          "options": [
+            "7",
+            "12",
+            "14",
+            "18"
+          ],
+          "correct": 2,
+          "hint": "Ramayana vanvas is 14. 12 is the Pandavas’ exile in the Mahabharata — that’s the epic mix-up."
+        },
+        {
+          "points": 200,
+          "id": "hm-m1",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Ashoka belonged to the…",
+          "options": [
+            "Gupta",
+            "Maurya",
+            "Nanda",
+            "Shunga"
+          ],
+          "correct": 1,
+          "hint": "3rd century BCE, grandson of Chandragupta. Guptas are the later “golden age”; Nandas came just before the Mauryas; Shungas came after."
+        },
+        {
+          "points": 200,
+          "id": "hm-m2",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The Taj Mahal was commissioned by…",
+          "options": [
+            "Akbar",
+            "Shah Jahan",
+            "Jahangir",
+            "Aurangzeb"
+          ],
+          "correct": 1,
+          "hint": "For Mumtaz Mahal, Agra. Akbar built Fatehpur Sikri; Aurangzeb is his son and did not commission the Taj."
+        },
+        {
+          "points": 200,
+          "id": "hm-m3",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "The Mahabharata war is fought at…",
+          "options": [
+            "Lanka",
+            "Kurukshetra",
+            "Ayodhya",
+            "Hastinapur palace"
+          ],
+          "correct": 1,
+          "hint": "The battlefield. Lanka and Ayodhya are Ramayana; Hastinapur is the Kuru capital, not the war site."
+        },
+        {
+          "points": 200,
+          "id": "hm-m4",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Mjolnir is wielded by…",
+          "options": [
+            "Odin",
+            "Loki",
+            "Thor",
+            "Tyr"
+          ],
+          "correct": 2,
+          "hint": "Norse hammer, Marvel and the myths. Odin has the spear Gungnir; Loki is the trickster; Tyr is the war god who lost a hand."
+        },
+        {
+          "points": 200,
+          "id": "hm-m5",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "medium",
+          "question": "Chhatrapati Shivaji Maharaj founded the…",
+          "options": [
+            "Vijayanagara Empire",
+            "Maratha Empire",
+            "Sikh Empire",
+            "Hoysala Empire"
+          ],
+          "correct": 1,
+          "hint": "17th-century Deccan. Vijayanagara is earlier south; Sikh Empire is Ranjit Singh in Punjab; Hoysala is medieval Karnataka."
+        },
+        {
+          "points": 300,
+          "id": "hm-h1",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Battle of Plassey was in…",
+          "options": [
+            "1526",
+            "1757",
+            "1857",
+            "1761"
+          ],
+          "correct": 1,
+          "hint": "Clive vs Siraj-ud-Daulah, Bengal — the East India Company foothold. 1526 is Panipat I (Babur); 1857 is the revolt; 1761 is Panipat III (Marathas). If stuck, say “the Bengal battle that made the Company a power.”"
+        },
+        {
+          "points": 300,
+          "id": "hm-h2",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Jallianwala Bagh was in…",
+          "options": [
+            "1915",
+            "1919",
+            "1922",
+            "1930"
+          ],
+          "correct": 1,
+          "hint": "Amritsar, General Dyer, Baisakhi. 1915 is Ghadar/WWI; 1922 is Chauri Chaura; 1930 is Dandi. If stuck, say “just after World War I, in Punjab.”"
+        },
+        {
+          "points": 300,
+          "id": "hm-h3",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "Qutub Minar was begun by…",
+          "options": [
+            "Iltutmish",
+            "Qutb-ud-din Aibak",
+            "Alauddin Khalji",
+            "Firoz Shah Tughlaq"
+          ],
+          "correct": 1,
+          "hint": "The slave-dynasty founder started it; Iltutmish finished much of it. Khalji and Tughlaq are later Delhi sultans. If stuck, say “the man the tower is named after.”"
+        },
+        {
+          "points": 300,
+          "id": "hm-h4",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The first emperor of Rome was…",
+          "options": [
+            "Julius Caesar",
+            "Augustus",
+            "Nero",
+            "Trajan"
+          ],
+          "correct": 1,
+          "hint": "Octavian, first emperor. Julius Caesar was dictator, never emperor; Nero and Trajan come later. If stuck, say “Caesar’s heir, not Caesar himself.”"
+        },
+        {
+          "points": 300,
+          "id": "hm-h5",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Battle of Hastings was in…",
+          "options": [
+            "1066",
+            "1215",
+            "1415",
+            "1588"
+          ],
+          "correct": 0,
+          "hint": "William of Normandy vs King Harold Godwinson, 14 October, south coast of England — the Norman Conquest starts here. If they’re stuck, say “the year the Normans conquered England,” don’t say the date. 1215 is Magna Carta; 1415 is Agincourt; 1588 is the Spanish Armada."
+        },
+        {
+          "points": 300,
+          "id": "hm-h6",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Epic of Gilgamesh comes from…",
+          "options": [
+            "Ancient Egypt",
+            "Sumer / Mesopotamia",
+            "Minoan Crete",
+            "Hittite Anatolia"
+          ],
+          "correct": 1,
+          "hint": "Oldest surviving epic, Gilgamesh of Uruk, between the Tigris and Euphrates. Egypt has different texts; Linear B / Crete is another early script world."
+        },
+        {
+          "points": 300,
+          "id": "hm-h7",
+          "category": "history-myths",
+          "type": "mcq",
+          "difficulty": "hard",
+          "question": "The Indus script is…",
+          "options": [
+            "Fully read like Brahmi",
+            "Still undeciphered",
+            "The same as Linear B",
+            "A form of cuneiform"
+          ],
+          "correct": 1,
+          "hint": "Harappan signs — still not cracked. Brahmi we can read; Linear B is Mycenaean Greek and was deciphered; cuneiform is Mesopotamian."
+        }
+      ]
+    }
+  ]
+}

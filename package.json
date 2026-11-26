@@ -1,0 +1,45 @@
+{
+  "name": "buzzroom",
+  "version": "1.0.0",
+  "description": "A party trivia game show for one big screen and a room full of phones. Node.js, Express 5 and Socket.IO with a three.js stage.",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "fresh": "node server.js --fresh",
+    "test": "node scripts/run-tests.js",
+    "test:stage": "node scripts/stage-check.js",
+    "deck": "node scripts/build-tv-deck.js",
+    "build:demo": "node scripts/build-demo.mjs",
+    "tunnel": "bash scripts/tunnel.sh"
+  },
+  "engines": {
+    "node": ">=20"
+  },
+  "keywords": [
+    "trivia",
+    "quiz",
+    "game-show",
+    "party-game",
+    "socket.io",
+    "express",
+    "threejs",
+    "realtime"
+  ],
+  "author": "Akhilendra Singh",
+  "license": "MIT",
+  "type": "commonjs",
+  "dependencies": {
+    "express": "^5.2.1",
+    "socket.io": "^4.8.3"
+  },
+  "devDependencies": {
+    "esbuild": "^0.24.0",
+    "puppeteer-core": "^24.43.1",
+    "socket.io-client": "^4.8.3"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/AkhilSingh2/buzzroom.git"
+  },
+  "homepage": "https://akhilsingh2.github.io/buzzroom/"
+}
