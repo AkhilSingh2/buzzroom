@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Buzzroom — Lifeline Chits</title>
+  <style>
+    @page { size: A4 portrait; margin: 8mm; }
+    * { box-sizing: border-box; }
+    html, body { margin: 0; padding: 0; }
+    body {
+      font-family: "Avenir Next", Avenir, "Trebuchet MS", sans-serif;
+      color: #111;
+    }
+    .sheet {
+      width: 194mm;
+      height: 281mm;
+      margin: 0 auto;
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      grid-template-rows: 1fr 1fr 1fr;
+      gap: 8mm;
+    }
+    .card {
+      border: 4px solid #111;
+      border-radius: 10px;
+      padding: 7mm 6mm 6mm;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      text-align: center;
+      background:
+        radial-gradient(circle at 50% 18%, #c9fff0 0%, #2ef2c4 42%, #1fb592 100%);
+      position: relative;
+      overflow: hidden;
+    }
+    .card::before {
+      content: "";
+      position: absolute;
+      inset: 3mm;
+      border: 2px dashed #111;
+      border-radius: 6px;
+      pointer-events: none;
+    }
+    .emoji {
+      font-size: 64px;
+      line-height: 1;
+      margin-bottom: 10px;
+      filter: drop-shadow(0 2px 0 #0003);
+    }
+    h1 {
+      font-family: Impact, Haettenschweiler, "Arial Narrow Bold", sans-serif;
+      font-size: 32px;
+      letter-spacing: 0.04em;
+      margin: 0;
+      text-transform: uppercase;
+      line-height: 1.05;
+    }
+  </style>
+</head>
+<body>
+  <div class="sheet">
+    <article class="card">
+      <div class="emoji">💬</div>
+      <h1>Slack a<br>friend</h1>
+    </article>
+    <article class="card">
+      <div class="emoji">✂️</div>
+      <h1>50 / 50</h1>
+    </article>
+    <article class="card">
+      <div class="emoji">🙋</div>
+      <h1>Audience<br>poll</h1>
+    </article>
+    <article class="card">
+      <div class="emoji">🦹</div>
+      <h1>Steal 200</h1>
+    </article>
+    <article class="card">
+      <div class="emoji">🤐</div>
+      <h1>Mute</h1>
+    </article>
+    <article class="card">
+      <div class="emoji">🎲</div>
+      <h1>Double or<br>nothing</h1>
+    </article>
+  </div>
+</body>
+</html>
