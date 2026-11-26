@@ -1,0 +1,136 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buzzroom — Host TV</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="host-body">
+  <div id="auth-overlay" class="host-auth-overlay">
+    <div class="host-auth-box">
+      <h2>Host Unlock</h2>
+      <p style="color:#888;margin-bottom:1rem;font-size:0.85rem;">Enter host PIN to control the show</p>
+      <div class="err" id="auth-err"></div>
+      <input id="pin-input" type="password" placeholder="PIN" autocomplete="off" />
+      <button class="btn" id="auth-btn" style="width:100%">Unlock Host</button>
+    </div>
+  </div>
+
+  <header class="host-header">
+    <div class="host-brand">
+      <h1>Buzzroom</h1>
+      <span class="badge live" id="state-badge">LOBBY</span>
+      <span class="badge muted" id="mode-badge">DAY 1</span>
+      <span class="badge muted" id="round-badge">ROUND 1</span>
+    </div>
+    <div class="host-meta">
+      <div class="join-box">
+        <canvas id="qr-canvas" width="128" height="128"></canvas>
+        <div>
+          <div style="font-size:0.65rem;color:#888;text-transform:uppercase;letter-spacing:0.08em;">Join on phone</div>
+          <div class="join-url" id="join-url">…</div>
+          <div style="font-size:0.7rem;color:#666;margin-top:0.25rem;" id="audience-count">0 audience</div>
+        </div>
+      </div>
+    </div>
+  </header>
+
+  <div class="host-main">
+    <aside class="leaderboard" id="leaderboard">
+      <h2>Live Scores</h2>
+      <div id="lb-list"></div>
+    </aside>
+
+    <section class="arena" id="arena">
+      <div id="hype-layer"></div>
+
+      <!-- LOBBY -->
+      <div class="arena-view lobby-view" id="view-lobby">
+        <h2>Waiting for Teams</h2>
+        <p style="color:#888;max-width:480px;">Players open the join URL on their phones. Unlock host controls with the PIN, then hit <strong style="color:#2ef2c4;">Start Game</strong>.</p>
+        <div id="lobby-teams" style="margin-top:1rem;color:#2ef2c4;font-family:var(--font);"></div>
+      </div>
+
+      <!-- CATEGORY SELECT -->
+      <div class="arena-view" id="view-categories">
+        <h2 style="font-family:var(--font);color:#2ef2c4;text-transform:uppercase;letter-spacing:0.08em;margin-bottom:1rem;text-align:center;">Category Masterboard</h2>
+        <div class="cat-grid" id="cat-grid"></div>
+      </div>
+
+      <!-- QUESTION -->
+      <div class="arena-view" id="view-question">
+        <div class="question-stage">
+          <div class="q-top">
+            <div>
+              <span class="badge" id="q-cat-badge">Category</span>
+              <span class="badge muted" id="q-type-badge" style="margin-left:0.35rem;">MCQ</span>
+            </div>
+            <div class="timer-ring" id="timer-ring">
+              <svg viewBox="0 0 90 90">
+                <circle class="track" cx="45" cy="45" r="38"></circle>
+                <circle class="progress" id="timer-progress" cx="45" cy="45" r="38"
+                  stroke-dasharray="238.76" stroke-dashoffset="0"></circle>
+              </svg>
+              <div class="timer-num" id="timer-num">15</div>
+            </div>
+          </div>
+          <div class="q-text" id="q-text">Question</div>
+          <img class="q-visual hidden" id="q-visual" alt="Visual clue" />
+          <button class="btn q-audio-btn hidden" id="q-audio-btn">▶ Play Audio Clue</button>
+          <div class="buzz-banner hidden" id="buzz-banner"></div>
+          <div class="answer-grid" id="answer-grid"></div>
+          <div class="answered-bar" id="answered-bar"></div>
+          <div class="reveal-deltas" id="reveal-deltas"></div>
+        </div>
+      </div>
+
+      <!-- CHANCE BOWL -->
+      <div class="arena-view chance-view" id="view-chance">
+        <h2>Chance Bowl</h2>
+        <p style="color:#888;" id="chance-drawer-label">Team draws a card…</p>
+        <div class="wheel-wrap">
+          <div class="wheel-pointer"></div>
+          <div class="wheel" id="chance-wheel"></div>
+        </div>
+        <div class="chance-result-text" id="chance-result-text"></div>
+        <button class="btn" id="host-pull-chance">Spin the Wheel</button>
+      </div>
+
+      <!-- LEADERBOARD BIG -->
+      <div class="arena-view leaderboard-view" id="view-leaderboard">
+        <h2>Leaderboard</h2>
+        <div class="big-scores" id="big-scores"></div>
+      </div>
+    </section>
+  </div>
+
+  <footer class="host-controls" id="host-controls">
+    <button class="btn" id="btn-start">Start Game</button>
+    <button class="btn ghost small" id="btn-mode">Toggle Day Mode</button>
+    <span class="sep"></span>
+    <button class="btn ghost small" id="btn-reveal">Force Reveal</button>
+    <button class="btn ghost small" id="btn-next">Next</button>
+    <button class="btn ghost small" id="btn-categories">Categories</button>
+    <button class="btn ghost small" id="btn-leaderboard">Leaderboard</button>
+    <span class="sep"></span>
+    <label style="font-size:0.7rem;color:#888;">Hot Seat</label>
+    <select id="hotseat-select"><option value="">— None —</option></select>
+    <button class="btn ghost small" id="btn-hotseat">Set Hot Seat</button>
+    <button class="btn ghost small" id="btn-buzzer">Buzzer Battle</button>
+    <span class="sep"></span>
+    <select id="score-team"></select>
+    <input type="number" id="score-delta" value="100" style="width:70px;" />
+    <button class="btn ghost small" id="btn-add">+ Pts</button>
+    <button class="btn ghost small" id="btn-sub">− Pts</button>
+    <span class="sep"></span>
+    <button class="btn ghost small" id="btn-force-chance">Force Chance</button>
+    <button class="btn danger small" id="btn-reset">Reset Game</button>
+  </footer>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/qrcode.js"></script>
+  <script src="/js/host.js"></script>
+</body>
+</html>

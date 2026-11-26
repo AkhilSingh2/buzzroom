@@ -1,0 +1,79 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <meta name="mobile-web-app-capable" content="yes" />
+  <title>Buzzroom — Controller</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="player-body">
+  <header class="player-header">
+    <h1>Buzzroom</h1>
+    <div style="display:flex;align-items:center;gap:0.5rem;">
+      <span class="score-chip hidden" id="my-score">0 pts</span>
+      <span class="player-status" id="player-status">Create a team</span>
+    </div>
+  </header>
+
+  <div class="conn-pill" id="conn-pill" data-conn="online"><span class="conn-dot"></span><span id="conn-text">Connected</span></div>
+
+  <main class="player-main" id="player-main">
+    <!-- PIN GATE -->
+    <div class="role-picker pin-gate" id="view-pin">
+      <h2>Enter Game PIN</h2>
+      <p class="join-help">The host has the PIN on the control panel. Ask them for it, then enter it here to join.</p>
+      <div class="pin-form">
+        <input id="pin-input" type="text" inputmode="numeric" autocomplete="one-time-code" maxlength="8" placeholder="PIN" enterkeyhint="go" />
+        <button class="btn pin-submit" id="btn-pin-submit" type="button">Enter</button>
+      </div>
+      <div class="pin-error hidden" id="pin-error"></div>
+    </div>
+
+    <!-- TEAM PICKER -->
+    <div class="role-picker hidden" id="view-team-pick">
+      <h2>Create Your Team</h2>
+      <p class="join-help">One phone per team. Sit together, choose a name, and play as one crew. Spectators should open /audience.html instead.</p>
+      <div class="custom-row">
+        <input id="custom-name" type="text" maxlength="24" placeholder="Enter team name" />
+        <button class="btn" id="btn-custom-join">Create Team</button>
+      </div>
+      <div class="rejoin-wrap hidden" id="rejoin-wrap"><span>OR REJOIN AN EXITED TEAM</span><div class="team-list" id="team-list"></div></div>
+    </div>
+
+    <!-- TEAM PLAY -->
+    <div class="hidden player-team-view" id="view-team">
+      <div class="wait-msg" id="team-wait">Waiting for the next question…</div>
+      <div class="powerup-tray hidden" id="powerup-tray"></div>
+      <div class="powerup-target hidden" id="powerup-target"><strong id="powerup-target-title">Choose a rival</strong><div id="powerup-target-list"></div><button class="btn ghost" id="btn-cancel-powerup">Cancel</button></div>
+      <div class="pad-grid hidden" id="pad-grid">
+        <button class="pad a" data-i="0"><span class="pad-letter">A</span><span class="pad-text" id="pad-a"></span></button>
+        <button class="pad b" data-i="1"><span class="pad-letter">B</span><span class="pad-text" id="pad-b"></span></button>
+        <button class="pad c" data-i="2"><span class="pad-letter">C</span><span class="pad-text" id="pad-c"></span></button>
+        <button class="pad d" data-i="3"><span class="pad-letter">D</span><span class="pad-text" id="pad-d"></span></button>
+      </div>
+      <div class="pad-hint hidden" id="pad-hint"></div>
+      <button class="buzzer-btn hidden" id="buzzer-btn">BUZZER</button>
+      <div class="chance-vote-controller hidden" id="chance-vote">
+        <div class="chance-vote-title">
+          <span>VOLUNTARY RISK ROUND</span>
+          <strong>ENTER THE CHANCE BOWL?</strong>
+          <p>Only teams that say YES can gain or lose from this round.</p>
+        </div>
+        <div class="chance-vote-buttons">
+          <button class="chance-yes" id="chance-yes">YES, I'M IN</button>
+          <button class="chance-no" id="chance-no">NO, I'M OUT</button>
+        </div>
+        <div class="chance-vote-status hidden" id="chance-vote-status"></div>
+      </div>
+      <div class="chance-target-controller hidden" id="chance-target-controller"><span>YOUR STEAL CARD LANDED!</span><strong>CHOOSE WHO TO STEAL FROM</strong><div id="chance-target-list"></div></div>
+      <button class="btn ghost exit-team-btn" id="btn-exit-team">Exit Team</button>
+    </div>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/player.js"></script>
+</body>
+</html>

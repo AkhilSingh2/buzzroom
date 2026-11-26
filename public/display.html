@@ -1,0 +1,147 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buzzroom — Big Screen</title>
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,700;0,900;1,900&family=Nunito:wght@600;800;900&family=Share+Tech+Mono&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="display-body">
+  <div id="sound-gate" class="sound-gate">
+    <div>
+      <span class="sound-icon">♪</span>
+      <strong>CLICK ONCE TO ENABLE SHOW SFX</strong>
+    </div>
+  </div>
+
+  <header class="display-header">
+    <div class="host-brand">
+      <div class="brand-mark">B</div>
+      <h1>Buzzroom</h1>
+    </div>
+    <div class="display-status">
+      <span class="badge live" id="round-badge">QUESTION —</span>
+    </div>
+  </header>
+
+  <canvas id="fx-confetti" class="fx-confetti hidden" aria-hidden="true"></canvas>
+
+  <canvas id="stage3d-canvas" class="stage3d-canvas" aria-hidden="true"></canvas>
+
+  <main class="display-main">
+    <section class="show-stage" id="show-stage">
+      <div class="stage-rays"></div>
+      <div id="hype-layer"></div>
+
+      <div class="show-view active" id="view-lobby">
+        <div class="show-kicker">LIVE FROM THE BUZZROOM</div>
+        <h2>GET YOUR TEAM READY</h2>
+        <p>Scan the code, pick your crew, and prepare for quiz chaos.</p>
+        <div class="join-count" id="lobby-count">WAITING FOR TEAMS</div>
+      </div>
+
+      <div class="show-view" id="view-category">
+        <div class="category-board" id="category-board">
+          <div class="show-kicker">CHOOSE YOUR CHALLENGE</div>
+          <h2>CATEGORIES</h2>
+          <div class="category-marquee" id="category-marquee"></div>
+        </div>
+        <div class="category-locked hidden" id="category-locked">
+          <div class="show-kicker">CATEGORY LOCKED IN</div>
+          <div class="category-locked-name" id="category-locked-name"></div>
+          <p class="category-locked-sub" id="category-locked-sub">Get ready…</p>
+        </div>
+      </div>
+
+      <div class="show-view question-show" id="view-question">
+        <div class="question-header">
+          <div>
+            <span class="badge" id="q-category">CATEGORY</span>
+            <span class="badge muted" id="q-type">MCQ</span>
+          </div>
+          <div class="timer-ring">
+            <svg viewBox="0 0 90 90">
+              <circle class="track" cx="45" cy="45" r="38"></circle>
+              <circle class="progress" id="timer-progress" cx="45" cy="45" r="38"
+                stroke-dasharray="238.76" stroke-dashoffset="0"></circle>
+            </svg>
+            <div class="timer-num" id="timer-num">15</div>
+          </div>
+        </div>
+        <div class="visual-stage hidden" id="visual-stage">
+          <canvas id="q-pixel" class="pixel-canvas" aria-label="Visual clue"></canvas>
+        </div>
+        <h2 class="display-question" id="q-text"></h2>
+        <div class="audio-clue hidden" id="audio-clue"><span>♪</span> AUDIO CLUE PLAYING</div>
+        <div class="buzz-banner hidden" id="buzz-banner"></div>
+        <div class="answer-grid display-answers" id="answer-grid"></div>
+        <div class="lock-count" id="answered-bar"></div>
+      </div>
+
+      <div class="show-view reveal-show" id="view-reveal">
+        <div class="reveal-head">
+          <span class="badge" id="reveal-category">CATEGORY</span>
+          <h2 class="reveal-question" id="reveal-question"></h2>
+          <div class="visual-stage reveal-visual hidden" id="reveal-visual-stage">
+            <canvas id="reveal-pixel" class="pixel-canvas" aria-label="Revealed visual"></canvas>
+          </div>
+          <div class="reveal-cue-line" id="reveal-cue">WHO PICKED WHAT</div>
+        </div>
+        <div class="reveal-columns" id="reveal-columns"></div>
+        <div class="reveal-noanswer" id="reveal-noanswer"></div>
+      </div>
+
+      <div class="show-view chance-optin-show" id="view-chance-optin">
+        <div class="show-kicker">VOLUNTARY RISK ROUND</div>
+        <h2>ENTER THE CHANCE BOWL?</h2>
+        <p>Every team: choose YES or NO on your controller.</p>
+        <div class="vote-tally">
+          <div><strong id="yes-count">0</strong><span>IN</span></div>
+          <div><strong id="waiting-count">0</strong><span>WAITING</span></div>
+          <div><strong id="no-count">0</strong><span>OUT</span></div>
+        </div>
+        <small class="chance-participant-label">TEAMS STEPPING FORWARD</small>
+        <div class="chance-participants" id="chance-participants"></div>
+      </div>
+
+      <div class="show-view chance-draw-show" id="view-chance-draw">
+        <div class="chance-copy">
+          <div class="show-kicker">CHANCE BOWL</div>
+          <h2 id="chance-drawer-label">GET READY TO DRAW</h2>
+          <p id="chance-progress"></p>
+          <div class="chance-result-text" id="chance-result-text"></div>
+        </div>
+        <div class="wheel-wrap">
+          <div class="wheel-pointer"></div>
+          <div class="wheel" id="chance-wheel"></div>
+        </div>
+        <div class="chance-chit" id="chance-chit"></div>
+      </div>
+      <div class="powerup-show-overlay" id="powerup-show-overlay"><strong id="powerup-show-title"></strong><span id="powerup-show-message"></span></div>
+
+      <div class="show-view leaderboard-show" id="view-leaderboard">
+        <div class="show-kicker" id="leaderboard-kicker">CURRENT STANDINGS</div>
+        <h2 id="leaderboard-title">LEADERBOARD</h2>
+        <div class="podium" id="podium"></div>
+      </div>
+    </section>
+
+    <section class="mascot-deck">
+      <div class="deck-title">TEAM ARENA</div>
+      <div class="mascot-grid" id="mascot-grid"></div>
+    </section>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script type="importmap">
+    { "imports": { "three": "/vendor/three.module.min.js" } }
+  </script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/qrcode.js"></script>
+  <script src="/js/mascots.js"></script>
+  <script src="/js/display.js"></script>
+  <script type="module" src="/js/stage3d.js"></script>
+</body>
+</html>

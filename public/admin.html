@@ -1,0 +1,238 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Buzzroom — Admin Console</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="admin-body">
+  <div id="auth-overlay" class="host-auth-overlay">
+    <form class="host-auth-box" id="auth-form">
+      <div class="brand-mark admin-mark">B</div>
+      <h2>Show Control</h2>
+      <p class="admin-muted">Private admin console</p>
+      <div class="err" id="auth-err"></div>
+      <input id="pin-input" type="password" placeholder="HOST PIN" autocomplete="off" />
+      <button class="btn" type="submit">Unlock Console</button>
+    </form>
+  </div>
+
+  <header class="admin-header">
+    <div>
+      <span class="admin-eyebrow">BUZZROOM</span>
+      <h1>Show Control</h1>
+    </div>
+    <div class="admin-badges">
+      <span class="badge live" id="state-badge">LOBBY</span>
+      <span class="badge muted" id="mode-badge">DAY 1</span>
+      <span class="badge muted" id="round-badge">QUESTION —</span>
+      <a class="btn ghost small" href="/display.html" target="_blank">Open Big Screen</a>
+    </div>
+  </header>
+
+  <main class="admin-main control-console">
+    <nav class="admin-step-nav">
+      <button class="active" data-admin-tab="setup">1. SETUP</button>
+      <button data-admin-tab="live">2. LIVE ROUND</button>
+      <button data-admin-tab="scores">3. SCORES</button>
+      <button data-admin-tab="chance">4. CHANCE BOWL</button>
+    </nav>
+
+    <section class="admin-panel admin-tab" id="tab-setup">
+      <div class="admin-panel-title">
+        <div><span class="admin-section-kicker">BEFORE THE SHOW</span><h2>Game Setup</h2></div>
+        <span id="setup-lock-label">Editable in lobby</span>
+      </div>
+      <div class="setup-grid">
+        <label class="setup-field"><span>Game format</span>
+          <select id="setup-day"><option value="1">Day 1 — all teams answer</option><option value="2">Day 2 — stage finale</option></select>
+        </label>
+        <label class="setup-field"><span>Number of teams</span>
+          <select id="setup-team-count"></select>
+        </label>
+      </div>
+      <h3 class="admin-subtitle">Team names</h3>
+      <div class="team-name-editor" id="team-name-editor"></div>
+      <h3 class="admin-subtitle">Categories in this game</h3>
+      <div class="category-checks" id="category-checks"></div>
+      <button class="btn" id="btn-save-setup">Save Setup</button>
+      <hr class="admin-divider" />
+      <div class="admin-panel-title"><div><h3>Chance Bowl Options</h3><span>Saved on this server</span></div></div>
+      <div class="chance-card-editor" id="chance-card-editor"></div>
+      <form class="chance-card-form" id="chance-card-form">
+        <input id="card-id" type="hidden" />
+        <input id="card-label" maxlength="32" placeholder="Card name, e.g. Bonus 200" required />
+        <select id="card-effect">
+          <option value="ADD_POINTS">Add points</option><option value="DEDUCT_POINTS">Deduct points</option>
+          <option value="STEAL_POINTS">Steal from another participant</option>
+          <option value="MULTIPLIER">Bank next-answer multiplier (5 questions)</option>
+          <option value="SKIP_NEXT">Bank Freeze Rival (5 questions)</option>
+          <option value="GRANT_SHIELD">Bank a sabotage shield (5 questions)</option>
+          <option value="SHARE_LOOT">Share loot with bowl teams</option>
+          <option value="UNDERDOG">Underdog boost if not 1st</option>
+          <option value="STREAK_KEEP">Bank streak insurance</option>
+        </select>
+        <input id="card-value" type="number" min="0" value="100" />
+        <input id="card-color" type="color" value="#2ef2c4" aria-label="Card colour" />
+        <button class="btn small" type="submit">Save Option</button>
+        <button class="btn ghost small hidden" id="btn-card-cancel" type="button">Cancel</button>
+      </form>
+      <div class="setup-start"><button class="btn admin-start-btn" id="btn-start">START GAME</button></div>
+      <div class="admin-danger-zone setup-reset"><div><strong>Need a clean slate?</strong><span>Clears scores, joins and used questions.</span></div><button class="btn danger" id="btn-reset-setup">Reset Entire Game</button></div>
+    </section>
+
+    <section class="admin-panel admin-live admin-tab hidden" id="tab-live">
+      <div class="admin-panel-title">
+        <h2>Live State</h2>
+        <span id="connection-summary">0 teams</span>
+      </div>
+      <div class="admin-question" id="current-question">
+        <strong>Lobby open</strong>
+        <span>Start when teams are connected.</span>
+      </div>
+      <div class="admin-actions">
+        <button class="btn hidden" id="btn-skip-intro">Skip Intro</button>
+        <button class="btn ghost hidden" id="btn-replay-audio">Replay Audio</button>
+        <button class="btn ghost" id="btn-reveal">Reveal</button>
+        <button class="btn ghost" id="btn-next">Next</button>
+        <button class="btn ghost" id="btn-categories">Categories</button>
+        <button class="btn ghost" id="btn-leaderboard">Leaderboard</button>
+        <button class="btn" id="btn-finish-game">Finish Game</button>
+        <button class="btn ghost" id="btn-lobby">Back to Lobby</button>
+        <span class="admin-control-separator"></span>
+        <button class="btn ghost small setting-toggle" id="btn-sfx">SFX ON</button>
+        <button class="btn ghost small setting-toggle" id="btn-haptics">Haptics ON</button>
+      </div>
+
+      <div class="join-panel" id="join-panel">
+        <div class="join-panel-main">
+          <span class="join-panel-kicker">Players join here — keep this off the big screen</span>
+          <strong class="join-pin" id="join-pin">----</strong>
+          <code class="join-panel-url" id="join-panel-url">—</code>
+          <span class="join-panel-note" id="join-panel-note"></span>
+        </div>
+        <div class="join-panel-actions">
+          <button class="btn small" id="btn-show-qr" type="button">Show Player QR</button>
+          <button class="btn ghost small" id="btn-rotate-pin" type="button">New PIN</button>
+          <button class="btn ghost small" id="btn-lock-joins" type="button">Lock Joins</button>
+        </div>
+      </div>
+      <div class="streak-config-panel" id="streak-config-panel">
+        <h3>Streak bonus</h3>
+        <label class="setup-field"><span>Enabled</span>
+          <select id="streak-enabled"><option value="true">On</option><option value="false">Off</option></select>
+        </label>
+        <label class="setup-field"><span>Starts at streak</span>
+          <input id="streak-threshold" type="number" min="1" max="10" value="2" />
+        </label>
+        <label class="setup-field"><span>Bonus per step</span>
+          <input id="streak-bonus" type="number" min="0" max="500" value="50" />
+        </label>
+        <label class="setup-field"><span>Max bonus</span>
+          <input id="streak-cap" type="number" min="0" max="2000" value="200" />
+        </label>
+        <button class="btn small" id="btn-save-streak" type="button">Save Streak Rules</button>
+      </div>
+      <div class="timer-control-panel">
+        <div><span>QUESTION TIMER</span><strong id="admin-timer-readout">20s</strong></div>
+        <label>Default seconds <input id="timer-seconds" type="number" min="5" max="180" value="20" /></label>
+        <button class="btn small" id="btn-save-timer">Save Default</button>
+        <button class="btn ghost small" id="btn-timer-pause">Pause</button>
+        <button class="btn ghost small" id="btn-timer-minus">−5s</button>
+        <button class="btn ghost small" id="btn-timer-plus">+5s</button>
+        <button class="btn ghost small" id="btn-timer-restart">Restart</button>
+      </div>
+      <div class="day2-round-panel hidden" id="day2-round-panel">
+        <h3>Day 2 round type</h3>
+        <div class="round-type-cards">
+          <label><input type="radio" name="round-type" value="SOLO" checked /><strong>Solo Turn</strong><span>Only the selected team answers.</span></label>
+          <label><input type="radio" name="round-type" value="BUZZER" /><strong>First to Buzz</strong><span>All teams race. A wrong answer costs 100 and reopens buzzers.</span></label>
+        </div>
+        <label class="setup-field" id="solo-team-field"><span>Team taking this turn</span><select id="active-team-select"></select></label>
+        <button class="btn small" id="btn-apply-round-type">Apply Round Type</button>
+      </div>
+      <div class="admin-panel-title">
+        <div><span class="admin-section-kicker">PICK THE NEXT QUESTION</span><h2>Question Board</h2></div>
+        <span class="admin-preview-hint">Eye icon previews a question without playing it</span>
+      </div>
+      <div class="cat-grid admin-cat-grid" id="cat-grid"></div>
+    </section>
+
+    <section class="admin-panel admin-tab hidden" id="tab-scores">
+      <div class="admin-panel-title">
+        <h2>Teams & Scores</h2>
+        <span>Manual override</span>
+      </div>
+      <div class="admin-inline score-log-row">
+        <div class="score-change-log" id="score-change-log">No manual score changes yet.</div>
+        <button class="btn ghost small" id="btn-undo-score" type="button" disabled>Undo Last</button>
+      </div>
+      <form class="admin-inline team-add-form" id="team-add-form"><input id="new-team-name" maxlength="24" placeholder="New team name" /><button class="btn small" type="submit">Add Team</button></form>
+      <div class="admin-team-list score-control-list" id="admin-team-list"></div>
+    </section>
+
+    <section class="admin-panel chance-admin admin-tab hidden" id="tab-chance">
+      <div class="admin-panel-title">
+        <h2>Chance Bowl</h2>
+        <span id="chance-phase">Not active</span>
+      </div>
+      <div class="chance-admin-actions">
+        <button class="btn" id="btn-open-chance">Ask All Teams: Yes / No</button>
+        <button class="btn ghost" id="btn-close-voting">Close Voting & Build Queue</button>
+      </div>
+      <div class="chance-vote-grid" id="chance-vote-grid"></div>
+      <div class="chance-queue-panel" id="chance-queue-panel">
+        <strong id="chance-current">No active drawer</strong>
+        <span id="chance-queue-label"></span>
+        <div class="admin-inline">
+          <button class="btn" id="btn-admin-draw">SPIN & DRAW FOR THIS TEAM</button>
+          <button class="btn ghost" id="btn-advance-chance">Advance to Next Team</button>
+          <button class="btn danger small" id="btn-end-chance">End Chance Bowl</button>
+        </div>
+        <div class="admin-inline hidden" id="chance-target-admin"><select id="chance-target-select"></select><button class="btn" id="btn-chance-target">Apply Steal Target</button></div>
+        <div class="admin-log" id="chance-history"></div>
+      </div>
+      <hr class="admin-divider" />
+      <button class="btn danger" id="btn-reset">Reset Entire Game</button>
+    </section>
+  </main>
+
+  <div class="admin-toast" id="admin-toast"></div>
+  <div id="admin-preview" class="admin-preview hidden" aria-hidden="true">
+    <div class="admin-preview-card">
+      <button class="btn ghost small admin-preview-close" id="btn-preview-close" type="button">Close</button>
+      <div class="admin-preview-meta">
+        <span id="preview-cat">CATEGORY</span>
+        <span id="preview-diff">EASY</span>
+        <span id="preview-points">100</span>
+      </div>
+      <h3 id="preview-question">Question</h3>
+      <canvas id="preview-pixel" class="admin-preview-pixel hidden" width="480" height="320"></canvas>
+      <img id="preview-image" class="admin-preview-image hidden" alt="Visual clue" />
+      <button class="btn ghost small hidden" id="btn-preview-audio" type="button">▶ Play audio clue</button>
+      <div class="admin-preview-options" id="preview-options"></div>
+      <aside class="admin-emcee-hint hidden" id="preview-emcee-hint">
+        <span>EMCEE NOTES · only on this screen</span>
+        <p id="preview-hint-text"></p>
+      </aside>
+      <div class="admin-preview-actions">
+        <button class="btn" id="btn-preview-play" type="button">Play this on the big screen</button>
+      </div>
+    </div>
+  </div>
+  <div id="admin-qr-overlay" class="qr-overlay hidden" aria-hidden="true">
+    <div class="qr-overlay-card">
+      <canvas id="admin-qr-canvas" width="560" height="560"></canvas>
+      <strong id="admin-qr-url"></strong>
+      <span>Team join QR · PIN <b id="admin-qr-pin">----</b> · click anywhere to close</span>
+    </div>
+  </div>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/qrcode.js"></script>
+  <script src="/js/mascots.js"></script>
+  <script src="/js/admin.js"></script>
+</body>
+</html>

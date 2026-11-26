@@ -1,0 +1,84 @@
+================================================================================
+3D CHARACTER ASSETS — SOURCES AND LICENSES
+buzzroom / public/models/
+Downloaded 2026-09-15
+================================================================================
+
+Every model in this directory is CC0 1.0 Universal (public domain dedication).
+NO ATTRIBUTION IS LEGALLY REQUIRED for any file here. Crediting "Kenney" or
+"www.kenney.nl" is appreciated by the author but explicitly optional.
+
+There are NO CC-BY, CC-BY-NC, GPL, or paid assets in this directory.
+
+--------------------------------------------------------------------------------
+PACK 1 — "Mini Characters" (v1.0) by Kenney
+--------------------------------------------------------------------------------
+Author:        Kenney (Kenney Vleugels / Kenney.nl)
+Pack page:     https://kenney.nl/assets/mini-characters
+Download URL:  https://kenney.nl/media/pages/assets/mini-characters/bfc7e272b4-1774770718/kenney_mini-characters.zip
+License:       CC0 1.0 Universal (Creative Commons Zero)
+License text:  http://creativecommons.org/publicdomain/zero/1.0/
+Verified via:  License.txt bundled inside the pack ZIP, which states:
+                 "License: (Creative Commons Zero, CC0)
+                  You can use this content for personal, educational, and
+                  commercial purposes.
+                  Support by crediting 'Kenney' or 'www.kenney.nl'
+                  (this is not a requirement)"
+               Also cross-checked against the CC0 badge on the pack preview
+               image and https://opengameart.org/content/mini-character-1
+               (same author, listed License(s): CC0).
+
+Files taken from this pack (GLB format, from "Models/GLB format/"):
+  character-female-a.glb
+  character-female-b.glb
+  character-female-c.glb
+  character-female-d.glb
+  character-female-e.glb
+  character-female-f.glb
+  character-male-a.glb
+  character-male-b.glb
+  character-male-c.glb
+  character-male-d.glb
+  character-male-e.glb
+  character-male-f.glb
+  Textures/colormap.png    <- shared by ALL 12 GLBs above (external reference)
+
+--------------------------------------------------------------------------------
+PACK 2 — "Blocky Characters" (v2.0) by Kenney
+--------------------------------------------------------------------------------
+Author:        Kenney (Kenney Vleugels / Kenney.nl)
+Pack page:     https://kenney.nl/assets/blocky-characters
+Download URL:  https://kenney.nl/media/pages/assets/blocky-characters/8369c0cf30-1749547469/kenney_blocky-characters_20.zip
+License:       CC0 1.0 Universal (Creative Commons Zero)
+License text:  http://creativecommons.org/publicdomain/zero/1.0/
+Verified via:  License.txt bundled inside the pack ZIP (same CC0 wording as
+               above, "Blocky Characters (2.0), Created/distributed by Kenney").
+
+Files taken from this pack (GLB format, from "Models/GLB format/"):
+  blocky-character-q.glb   (renamed from "character-q.glb" to avoid a name
+                            clash with the Mini Characters set; the file itself
+                            is byte-identical to the pack original)
+  Textures/texture-q.png   <- used only by blocky-character-q.glb
+
+================================================================================
+IMPORTANT: TEXTURES ARE EXTERNAL, NOT EMBEDDED
+================================================================================
+These GLB files do NOT embed their textures. Each one references its image by a
+relative URI:
+
+  character-*.glb          -> "Textures/colormap.png"
+  blocky-character-q.glb   -> "Textures/texture-q.png"
+
+The Textures/ subdirectory MUST stay next to the .glb files. three.js
+GLTFLoader resolves these URIs relative to the URL the .glb was loaded from,
+so loading "/models/character-male-a.glb" fetches "/models/Textures/colormap.png"
+automatically. Moving a .glb without moving Textures/ produces untextured
+(white) characters.
+
+================================================================================
+UNUSED PACK CONTENT
+================================================================================
+Both source ZIPs also ship FBX and OBJ versions, per-model preview PNGs, and
+(in Mini Characters) wheelchairs and mobility-aid props. None of that was
+copied here, to keep this directory small. Re-download from the URLs above if
+any of it is needed later.

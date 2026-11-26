@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no, viewport-fit=cover" />
+  <meta name="apple-mobile-web-app-capable" content="yes" />
+  <title>Buzzroom — Audience</title>
+  <link rel="stylesheet" href="/css/style.css" />
+</head>
+<body class="player-body audience-body">
+  <header class="player-header">
+    <h1>Audience</h1>
+    <span class="player-status" id="audience-status">Spectator</span>
+  </header>
+
+  <main class="player-main audience-main">
+    <p class="audience-blurb">You are watching the show. Cheer — you cannot join a team from here.</p>
+
+    <section class="audience-scoreboard" id="audience-scoreboard">
+      <h2>Live Scores</h2>
+      <div id="audience-scores"></div>
+    </section>
+
+    <section class="audience-question-panel" id="audience-question-panel">
+      <span class="badge muted" id="audience-phase">WAITING</span>
+      <h2 id="audience-question-text">The next question will appear here</h2>
+      <div class="audience-options" id="audience-options"></div>
+    </section>
+
+    <p class="audience-blurb" style="margin-top:auto;">Pump up the room</p>
+    <div class="hype-grid">
+      <button class="hype-btn" data-hype="hype"><span class="emoji">🎉</span>HYPE</button>
+      <button class="hype-btn" data-hype="airhorn"><span class="emoji">🎺</span>AIRHORN</button>
+      <button class="hype-btn" data-hype="fire"><span class="emoji">🔥</span>ON FIRE</button>
+      <button class="hype-btn" data-hype="applause"><span class="emoji">👏</span>APPLAUSE</button>
+    </div>
+  </main>
+
+  <script src="/socket.io/socket.io.js"></script>
+  <script src="/js/audio.js"></script>
+  <script src="/js/audience.js"></script>
+</body>
+</html>
