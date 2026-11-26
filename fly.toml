@@ -1,0 +1,35 @@
+app = "buzzroom"
+primary_region = "lhr"
+
+[build]
+  dockerfile = "Dockerfile"
+
+[env]
+  PORT = "8080"
+  BUZZROOM_STATE_FILE = "/data/game-state.json"
+
+[[mounts]]
+  source = "buzzroom_data"
+  destination = "/data"
+
+[http_service]
+  internal_port = 8080
+  force_https = true
+  auto_stop_machines = false
+  auto_start_machines = true
+  # One machine only: the game state lives in memory, so a second instance would
+  # serve a different show to half the phones.
+  min_machines_running = 1
+
+  [http_service.concurrency]
+    type = "connections"
+    soft_limit = 200
+    hard_limit = 400
+
+[checks.up]
+  type = "http"
+  port = 8080
+  path = "/healthz"
+  interval = "15s"
+  timeout = "3s"
+  grace_period = "10s"

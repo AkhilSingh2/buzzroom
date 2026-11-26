@@ -1,0 +1,12 @@
+node_modules
+npm-debug.log
+.git
+.gitignore
+.game-state.json
+/tmp
+*.md
+!README.md
+_site
+docs
+demo
+finals/tv
